@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Index — MDCP</title>
+  <meta name="description" content="The full MDCP tree: every chapter and topic in book order, expandable, searchable, with per-chapter reading progress.">
+  <meta name="theme-color" content="#07090d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/tree.css">
+</head>
+<body data-page="index">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="MDCP home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 4v16"/><path d="M6 9h5a3 3 0 0 1 3 3"/><path d="M14 12h4"/>
+            <path d="M6 16h5a3 3 0 0 0 3-3"/><path d="M14 15h4"/>
+          </svg>
+        </span>
+        <span class="brand-text">MDCP<span class="dot">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="tree.html" data-nav="index">Index</a>
+        <a class="nav-ghost" href="https://github.com/codec07/cp-book" target="_blank" rel="noopener">
+          <span>Source</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M8 7h9v9"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap index-page">
+    <header class="index-head">
+      <div class="index-head-top">
+        <div>
+          <p class="eyebrow"><span class="pulse"></span> The Index</p>
+          <h1>Everything, in one tree.</h1>
+          <p class="lede">
+            Chapters are the trunk, topics are the branches. Expand only what you need,
+            search across the whole book, and the reader remembers where you stopped.
+          </p>
+        </div>
+
+        <aside class="index-progress-card" aria-label="Reading progress">
+          <div class="ipc-label">Your progress</div>
+          <div class="ipc-num" id="progressText">0 <span>/ 0 pages</span></div>
+          <div class="ipc-bar"><i id="progressBar"></i></div>
+          <button class="ipc-reset" id="resetProgress" type="button">Reset</button>
+        </aside>
+      </div>
+
+      <div class="index-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>
+          </svg>
+          <input id="treeSearch" type="search" placeholder="Search chapters and topics…" autocomplete="off" aria-label="Search the index">
+          <kbd>/</kbd>
+        </label>
+        <div class="tool-buttons">
+          <button class="btn btn-quiet" id="expandAll" type="button">Expand all</button>
+          <button class="btn btn-quiet" id="collapseAll" type="button">Collapse all</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="tree" id="tree" aria-live="polite"></div>
+
+    <p class="empty" id="treeEmpty" hidden>
+      <strong>No matches.</strong>
+      Try a shorter word, or a topic number like “13”.
+    </p>
+
+    <footer class="index-foot">
+      <span id="treeCount">Loading the index…</span>
+      <span>Tip: press <span class="mono">/</span> to search · <span class="mono">←</span> <span class="mono">→</span> navigate inside the reader</span>
+    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 4v16"/><path d="M6 9h5a3 3 0 0 1 3 3"/><path d="M14 12h4"/>
+              <path d="M6 16h5a3 3 0 0 0 3-3"/><path d="M14 15h4"/>
+            </svg>
+          </span>
+          <p class="footer-copy"><strong>MDCP</strong> — Markdown Competitive Programming</p>
+        </div>
+        <p class="footer-copy" style="margin-top:10px">Rendered from the book's markdown. Reading progress stays in your browser.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="tree.html">Index</a>
+        <a href="https://github.com/codec07/cp-book" target="_blank" rel="noopener">Source</a>
+        <span class="footer-copy" style="padding:6px 10px">&copy; <span data-year></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="padding:20px;text-align:center;color:#fbbf24">MDCP needs JavaScript to build the index.</p>
+  </noscript>
+
+  <script defer src="data/manifest.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <script defer src="assets/js/tree.js"></script>
+</body>
+</html>

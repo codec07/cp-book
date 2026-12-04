@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MDCP — Competitive programming, rendered</title>
+  <meta name="description" content="MDCP turns the Competitive Programming using C++ book into a fast, dark, searchable reading experience: a tree index for every chapter, rendered maths, and solutions that stay folded until you want them.">
+  <meta name="theme-color" content="#07090d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="MDCP home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 4v16"/><path d="M6 9h5a3 3 0 0 1 3 3"/><path d="M14 12h4"/>
+            <path d="M6 16h5a3 3 0 0 0 3-3"/><path d="M14 15h4"/>
+          </svg>
+        </span>
+        <span class="brand-text">MDCP<span class="dot">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="tree.html" data-nav="index">Index</a>
+        <a class="nav-ghost" href="https://github.com/codec07/cp-book" target="_blank" rel="noopener">
+          <span>Source</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M8 7h9v9"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================ hero ============================ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> The Complete Book · <span id="heroChapters">4</span> chapters live</p>
+          <h1>Competitive programming,<br><span class="grad">rendered for reading.</span></h1>
+          <p class="lede">
+            MDCP turns the book's markdown into a fast, dark, distraction-free reader:
+            a collapsible tree for every chapter, maths that actually renders,
+            highlighted C++17, and solutions that stay folded until you ask for them.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tree.html">
+              Open the Index
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+              </svg>
+            </a>
+            <a class="btn btn-quiet" id="startReading" href="viewer.html">Start from page one</a>
+          </div>
+          <p class="hero-note">No account. No build step in the browser. Just your markdown, rendered.</p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-stack">
+            <div class="art-card back2"></div>
+            <div class="art-card back"></div>
+            <div class="art-card">
+              <div class="art-head">
+                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                <span class="art-name">Topic 09 — Range DP &amp; Digit DP</span>
+              </div>
+              <div class="art-body">
+                <div class="art-chapter">
+                  <span class="num">04</span>
+                  CP Level 3
+                  <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"/>
+                  </svg>
+                </div>
+                <div class="art-nodes">
+                  <div class="art-node"><span class="node-pip"></span> Range DP: the split point <span class="node-min">12m</span></div>
+                  <div class="art-node active"><span class="node-pip"></span> Digit DP: the tight flag <span class="node-min">14m</span></div>
+                  <div class="art-node"><span class="node-pip"></span> Unsolved problems <span class="node-min">21m</span></div>
+                </div>
+              </div>
+              <div class="art-code"><span class="c-cm">// count numbers ≤ N with no equal neighbours</span>
+<span class="c-kw">long long</span> go(<span class="c-kw">int</span> pos, <span class="c-kw">int</span> last, <span class="c-kw">int</span> tight) {
+  <span class="c-kw">if</span> (pos == n) <span class="c-kw">return</span> <span class="c-num">1</span>;
+  ...
+}</div>
+            </div>
+            <span class="art-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"/>
+              </svg>
+              Solution folded
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ stats ============================ -->
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><span class="stat-num" id="statChapters">4</span><span class="stat-label">chapters</span></div>
+        <div class="stat"><span class="stat-num" id="statTopics">46</span><span class="stat-label">topics</span></div>
+        <div class="stat"><span class="stat-num" id="statWords">272k</span><span class="stat-label">words written</span></div>
+        <div class="stat"><span class="stat-num" id="statHours">21.6 h</span><span class="stat-label">of reading</span></div>
+      </div>
+    </div>
+
+    <!-- ============================ continue ============================ -->
+    <div class="wrap" style="margin-top:18px">
+      <div class="continue-card" id="continueCard" hidden>
+        <span class="continue-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+        </span>
+        <div class="continue-body">
+          <p class="eyebrow">Pick up where you left off</p>
+          <p class="continue-title" id="continueLabel"></p>
+          <p id="continueMeta"></p>
+        </div>
+        <a class="btn btn-quiet" id="continueLink" href="#">Continue reading</a>
+      </div>
+    </div>
+
+    <!-- ============================ features ============================ -->
+    <section class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why a reader</p>
+        <h2>The book, as something you can actually use.</h2>
+        <p>Markdown on disk is perfect for writing and terrible for reading. MDCP keeps the files as the single source of truth and adds the three things a book needs: structure, typography, and a way back.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+          </span>
+          <h3>Read without friction</h3>
+          <p>KaTeX mathematics, highlighted C++17, styled tables, callouts and a sticky “on this page” rail. A thin progress line tells you how far in you are.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="12" r="2"/>
+              <path d="M6 8v8"/><path d="M8 6h4a2 2 0 0 1 2 2v2"/><path d="M8 18h4a2 2 0 0 0 2-2v-2"/>
+            </svg>
+          </span>
+          <h3>Find anything</h3>
+          <p>A tree of chapters and topics that expands exactly as far as you need. Instant search, expand-all when you want the map, and a visited marker on every page you finish.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 10 8 10 8a18.5 18.5 0 0 1-2.16 3.19"/>
+              <path d="M6.61 6.61A18.5 18.5 0 0 0 2 12s3 8 10 8a9.7 9.7 0 0 0 5.39-1.61"/>
+              <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/><path d="m2 2 20 20"/>
+            </svg>
+          </span>
+          <h3>Keep the thinking</h3>
+          <p>Every solved problem hides its solution behind a disclosure. You read the statement, close the page and try it — then open the answer when you are ready, not before.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================ library ============================ -->
+    <section class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">The library</p>
+        <h2>Four chapters. One tree.</h2>
+        <p>Everything available so far, in book order. Each card opens the chapter overview; the Index opens the topic-level tree.</p>
+      </div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+      <div class="chapter-grid-foot" id="chapterFoot"></div>
+    </section>
+
+    <!-- ============================ anatomy ============================ -->
+    <section class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">Anatomy</p>
+        <h2>Every topic has the same shape.</h2>
+        <p>That is deliberate: once you know the rhythm, you can skip to the part you need — the story, the trap table, or the five problems at the end.</p>
+      </div>
+      <div class="anatomy">
+        <div class="anatomy-list">
+          <div class="anatomy-item">
+            <span class="anatomy-dot">01</span>
+            <div><h3>The hook</h3><p>A concrete situation before any definition, so the technique has something to attach to.</p></div>
+          </div>
+          <div class="anatomy-item">
+            <span class="anatomy-dot">02</span>
+            <div><h3>Prerequisites and outcomes</h3><p>What you must already know, and precisely what you will be able to do afterwards.</p></div>
+          </div>
+          <div class="anatomy-item">
+            <span class="anatomy-dot">03</span>
+            <div><h3>Numbered sections</h3><p>One idea per section, each closing with the case where it fails.</p></div>
+          </div>
+          <div class="anatomy-item">
+            <span class="anatomy-dot">04</span>
+            <div><h3>Solved problems</h3><p>Contest-style prose, constraints as the only hint, and the full solution folded away.</p></div>
+          </div>
+          <div class="anatomy-item">
+            <span class="anatomy-dot">05</span>
+            <div><h3>Key takeaways</h3><p>The compressed form — ten lines you can reread the night before a contest.</p></div>
+          </div>
+          <div class="anatomy-item">
+            <span class="anatomy-dot">06</span>
+            <div><h3>Common mistakes</h3><p>A symptom-to-fix table covering the bugs that survive sample tests.</p></div>
+          </div>
+          <div class="anatomy-item">
+            <span class="anatomy-dot">07</span>
+            <div><h3>Practice and next up</h3><p>Five solved, five unsolved, and the exact page this one prepares you for.</p></div>
+          </div>
+        </div>
+
+        <div class="anatomy-preview" aria-hidden="true">
+          <div class="ap-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span style="margin-left:8px">topic-05.md</span>
+          </div>
+          <div class="ap-body">
+            <div class="ap-topic">Topic 05 — Knapsack</div>
+            <p class="ap-title">The Expedition Pack</p>
+            <div class="ap-lines"><i></i><i></i><i></i><i></i><i></i></div>
+            <pre class="ap-code">for (int c = W; c &gt;= w; --c)
+    dp[c] = max(dp[c], dp[c - w] + v);</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ cta ============================ -->
+    <section class="wrap">
+      <div class="cta">
+        <h2>Start with chapter one.</h2>
+        <p>Fifteen topics of C++ for contests, then the whole climb to Level 3. Your progress is saved in this browser — nothing leaves your machine.</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:0">
+          <a class="btn btn-primary" href="tree.html">Browse the index</a>
+          <a class="btn btn-quiet" id="ctaStart" href="viewer.html">Open page one</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 4v16"/><path d="M6 9h5a3 3 0 0 1 3 3"/><path d="M14 12h4"/>
+              <path d="M6 16h5a3 3 0 0 0 3-3"/><path d="M14 15h4"/>
+            </svg>
+          </span>
+          <p class="footer-copy"><strong>MDCP</strong> — Markdown Competitive Programming</p>
+        </div>
+        <p class="footer-copy" style="margin-top:10px">Rendered from the book's markdown. Reading progress stays in your browser.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="tree.html">Index</a>
+        <a href="https://github.com/codec07/cp-book" target="_blank" rel="noopener">Source</a>
+        <span class="footer-copy" style="padding:6px 10px">&copy; <span data-year></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="padding:20px;text-align:center;color:#fbbf24">MDCP needs JavaScript to render the book.</p>
+  </noscript>
+
+  <script defer src="data/manifest.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <script defer src="assets/js/home.js"></script>
+</body>
+</html>

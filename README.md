@@ -6,6 +6,16 @@ This is not a syntax reference and it is not a problem archive. It is a **book y
 
 ---
 
+## Read it in the browser — MDCP
+
+**MDCP** (*Markdown Competitive Programming*) is the browser edition of this book, rendered directly from these same markdown files. It adds a collapsible tree index for every chapter and topic, properly rendered mathematics, syntax-highlighted C++17, and solutions that stay folded until you open them.
+
+- **Source & setup:** [MDCP/README.md](MDCP/README.md)
+- **Run it locally:** `python -m http.server 8000` at the repository root, then open `http://localhost:8000/MDCP/`
+- **Official URL:** 🚧 under active development — the hosted site will be live soon.
+
+---
+
 ## Start here
 
 | If you are… | Begin at | Then |
@@ -72,11 +82,13 @@ Every topic file follows the same contract:
 Competitive Programming using C++ Complete Book/
 ├── content.md                    ← the master syllabus (single source of truth)
 ├── README.md                     ← this file
-└── CPP for CP/                   ← Chapter 1
-    ├── README.md                 ← chapter guide and table of contents
-    ├── Topic 01 - ....md
-    ├── ...
-    └── Topic 15 - ....md
+├── MDCP/                         ← browser edition (Home · Index · Reader)
+├── CPP for CP/                   ← Chapter 1
+│   ├── README.md                 ← chapter guide and table of contents
+│   ├── Topic 01 - ....md
+│   ├── ...
+│   └── Topic 15 - ....md
+└── CP Level 1/ … CP Level 3/     ← Chapters 2–4
 ```
 
 ### Naming conventions
