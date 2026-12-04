@@ -540,48 +540,31 @@ The jump from $O(n^{2})$ to $O(n \log n)$ is the difference between $n = 5000$ a
 
 ---
 
-## 15. Pitfalls
-
-| Symptom | Cause | Fix |
-|---|---|---|
-| answer $0$ on a decreasing array | `dp` initialised to $0$ | initialise to $1$ |
-| answer too large on duplicates | `<` used where `<=` is required | match the statement's ordering |
-| `tails` printed as the answer | `tails` is not a subsequence | print `tails.size()`, or reconstruct |
-| `upper_bound`/`lower_bound` swapped | strictness mixed up | `lower_bound` = strict, `upper_bound` = non-decreasing |
-| reconstruction reversed | parents walked from the end | `reverse` before printing |
-| reconstruction invalid on ties | `parent` overwritten on `==` | only update on strict improvement |
-| envelopes wrong on equal widths | second key sorted ascending | sort descending within the tie group |
-| weighted LIS too slow | patience used on weights | Fenwick tree of prefix maxima |
-| count LIS double counts | duplicate values counted twice | deduplicate by value, or follow the statement |
-| minimum-cover answer is the wrong LIS | direction reversed | increasing chutes ⇒ non-increasing obstruction |
-
----
-
-## 16. Unsolved problems
+## 15. Unsolved problems
 
 Five problems, ordered by how much of this topic they use. The third and the fifth are the ones worth budgeting real time for.
 
-### 16.1 The Long Stretch
+### 15.1 The Long Stretch
 
 > A sequence of $n$ integers is given in arrival order, with $n \le 200{,}000$. Find the length of the longest strictly increasing subsequence. Values are between $-10^{9}$ and $10^{9}$.
 
-### 16.2 The Equal Heights
+### 15.2 The Equal Heights
 
 > A row of $n$ students is given in order, each with a height, with $n \le 500{,}000$. Select the largest possible group that keeps the original order and never decreases in height - equal heights are allowed. Report the group's size.
 
-### 16.3 The Envelope Stack
+### 15.3 The Envelope Stack
 
 > A stationery cupboard holds $n$ envelopes, each with a width and a height, with $n \le 200{,}000$. One envelope fits inside another only if both its width and its height are strictly smaller. Envelopes may be reordered freely. What is the largest number that can be nested into a single stack? Widths and heights are between $1$ and $10^{9}$, and two envelopes may share a width.
 
-### 16.4 The Weighted Chain
+### 15.4 The Weighted Chain
 
 > A sequence of $n$ items is given in order, each with a value and a score, with $n \le 2000$. Select a subsequence whose values strictly increase and whose total score is as large as possible. Scores are positive and at most $10^{9}$; report only the maximum total.
 
-### 16.5 The Mountain Parade
+### 15.5 The Mountain Parade
 
 > A sequence of $n$ altitudes is given in order, with $n \le 200{,}000$. Find the longest subsequence that first strictly increases and then strictly decreases - a single peak, where the peak belongs to both halves and either half may be empty. Report its length.
 
-Problem 16.5 is the classic two-pass pattern: one LIS pass left to right, one right to left, and the answer combines them at the peak. Beware the double-counted peak and beware using `<=` where the statement says "strictly".
+Problem 15.5 is the classic two-pass pattern: one LIS pass left to right, one right to left, and the answer combines them at the peak. Beware the double-counted peak and beware using `<=` where the statement says "strictly".
 
 ---
 
@@ -597,6 +580,23 @@ Problem 16.5 is the classic two-pass pattern: one LIS pass left to right, one ri
 8. Weighted variants drop the patience trick and use a Fenwick tree of prefix maxima over compressed values.
 9. For nested pairs, sort the first coordinate ascending and the tied second coordinate descending, then take a strict LIS on the second.
 10. A constraint of $10^{5}$ or more is the statement telling you that $O(n^{2})$ is not the intended solution.
+
+---
+
+## Common Mistakes & Pitfalls
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| answer $0$ on a decreasing array | `dp` initialised to $0$ | initialise to $1$ |
+| answer too large on duplicates | `<` used where `<=` is required | match the statement's ordering |
+| `tails` printed as the answer | `tails` is not a subsequence | print `tails.size()`, or reconstruct |
+| `upper_bound`/`lower_bound` swapped | strictness mixed up | `lower_bound` = strict, `upper_bound` = non-decreasing |
+| reconstruction reversed | parents walked from the end | `reverse` before printing |
+| reconstruction invalid on ties | `parent` overwritten on `==` | only update on strict improvement |
+| envelopes wrong on equal widths | second key sorted ascending | sort descending within the tie group |
+| weighted LIS too slow | patience used on weights | Fenwick tree of prefix maxima |
+| count LIS double counts | duplicate values counted twice | deduplicate by value, or follow the statement |
+| minimum-cover answer is the wrong LIS | direction reversed | increasing chutes ⇒ non-increasing obstruction |
 
 ---
 

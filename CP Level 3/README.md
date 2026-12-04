@@ -49,15 +49,15 @@ By the end of Chapter 4:
 | 02 | [Math for CP Part 2](Topic%2002%20-%20Math%20for%20CP%20Part%202%20%28Modular%20Arithmetic%2C%20Modular%20Exponentiation%2C%20Modular%20Inverse%2C%20Modular%20Inverse%20with%20Exponentiation%2C%20Modular%20Inverse%20with%20Euclidean%20Division%29.md) | Modular arithmetic, binary exponentiation, four ways to invert | 17 | 734 | 34 min |
 | 03 | [Math for CP Part 3](Topic%2003%20-%20Math%20for%20CP%20Part%203%20%28Combinatorics%2C%20Binomial%20Coefficients%2C%20Derangements%2C%20Stars%20and%20Bars%2C%20Expected%20Value%2C%20Linearity%20of%20Expectation%2C%20Expected%20Products%29.md) | Binomials, derangements, stars and bars, expectation and its linearity | 17 | 730 | 31 min |
 | 04 | [Dynamic Programming Part 1](Topic%2004%20-%20Dynamic%20Programming%20-%20Part%201%20%28Introduction%20to%20Dynamic%20Programming%29.md) | What a state is, order and dependencies, memo vs tabulation | 16 | 723 | 29 min |
-| 05 | [Dynamic Programming Part 2](Topic%2005%20-%20Dynamic%20Programming%20-%20Part%202%20%28Knapsack%20DP%29.md) | 0/1, unbounded, counting, bounded by binary splitting, reconstruction | 16 | 609 | 26 min |
-| 06 | [Dynamic Programming Part 3](Topic%2006%20-%20Dynamic%20Programming%20-%20Part%203%20%28Paths%20on%20Grids%29.md) | Obstacles, costs, triangles, two walkers, one-bit extra state | 16 | 676 | 27 min |
-| 07 | [Dynamic Programming Part 4](Topic%2007%20-%20Dynamic%20Programming%20-%20Part%204%20%28Longest%20Increasing%20Subsequence%29.md) | $O(n^{2})$, patience sorting, reconstruction, Dilworth duality | 16 | 631 | 26 min |
-| 08 | [Dynamic Programming Part 5](Topic%2008%20-%20Dynamic%20Programming%20-%20Part%205%20%28Bitmask%20DP%29.md) | Set states, TSP, assignment, submask enumeration, SOS DP | 16 | 708 | 28 min |
-| 09 | [Dynamic Programming Part 6](Topic%2009%20-%20Dynamic%20Programming%20-%20Part%206%20%28Range%20DP%20and%20Digit%20DP%29.md) | Interval DP by length, digit DP with tight and started flags | 16 | 652 | 26 min |
+| 05 | [Dynamic Programming Part 2](Topic%2005%20-%20Dynamic%20Programming%20-%20Part%202%20%28Knapsack%20DP%29.md) | 0/1, unbounded, counting, bounded by binary splitting, reconstruction | 15 | 609 | 26 min |
+| 06 | [Dynamic Programming Part 3](Topic%2006%20-%20Dynamic%20Programming%20-%20Part%203%20%28Paths%20on%20Grids%29.md) | Obstacles, costs, triangles, two walkers, one-bit extra state | 15 | 676 | 27 min |
+| 07 | [Dynamic Programming Part 4](Topic%2007%20-%20Dynamic%20Programming%20-%20Part%204%20%28Longest%20Increasing%20Subsequence%29.md) | $O(n^{2})$, patience sorting, reconstruction, Dilworth duality | 15 | 631 | 26 min |
+| 08 | [Dynamic Programming Part 5](Topic%2008%20-%20Dynamic%20Programming%20-%20Part%205%20%28Bitmask%20DP%29.md) | Set states, TSP, assignment, submask enumeration, SOS DP | 15 | 708 | 28 min |
+| 09 | [Dynamic Programming Part 6](Topic%2009%20-%20Dynamic%20Programming%20-%20Part%206%20%28Range%20DP%20and%20Digit%20DP%29.md) | Interval DP by length, digit DP with tight and started flags | 15 | 652 | 26 min |
 | 10 | [Level 3 Solved Problem Set](Topic%2010%20-%20Level%203%20Solved%20Problem%20Set.md) | 20 problems solved end to end, each with its trap | 20 | 1,599 | 43 min |
 | 11 | [Level 3 Unsolved Problem Set](Topic%2011%20-%20Level%203%20Unsolved%20Problem%20Set.md) | 50 problems with constraints, grouped by family, with a grading rubric | 14 | 381 | 21 min |
 
-**Totals:** 11 topics · 182 sections · 8,308 lines · 66,227 words · 115 `cpp` blocks · **65 complete programs compiled and run against the output shown** · 65 collapsible solutions.
+**Totals:** 11 topics · 177 sections · 8,308 lines · 66,234 words · 115 `cpp` blocks · **65 complete programs compiled and run against the output shown** · 65 collapsible solutions.
 
 Of the solved problems, **45** are worked examples inside Topics 01–09 (five per topic) and **20** are in Topic 10; the ninety-eight unsolved problems are five to six per topic plus the fifty in Topic 11.
 

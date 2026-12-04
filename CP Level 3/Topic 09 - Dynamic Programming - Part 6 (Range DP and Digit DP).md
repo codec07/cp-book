@@ -561,48 +561,31 @@ Practical limits: $n \le 500$ for $O(n^{3})$ interval DP under a two-second limi
 
 ---
 
-## 15. Pitfalls
-
-| Symptom | Cause | Fix |
-|---|---|---|
-| interval answers are zero | table filled by $l$ then $r$ | fill by increasing length |
-| matrix chain returns $0$ | `dp[l][r]` not reset to `INF` | reset inside the length loop |
-| palindrome off by two on `aa` | `len == 2` not special-cased | handle it explicitly |
-| coin game reports a fraction | divided halves separately | `(total + advantage) / 2` |
-| digit DP counts too few numbers | leading zero treated as a digit | `started` flag or sentinel |
-| digit DP counts too many numbers | `tight` never released | `tight && d == lim` |
-| digit DP crashes at `last = -1` | memo indexed by `last` | index by `last + 1` |
-| second range query wrong | memo not cleared between calls | `memset` after setting `D` |
-| digit DP array overflow | memo sized for the target, not the maximum visited sum | size for `9 * len` |
-| substring vs subsequence | statement misread | contiguous ⇒ different DP |
-
----
-
-## 16. Unsolved problems
+## 15. Unsolved problems
 
 Five problems: three range DP of increasing subtlety, two digit DP with extra state.
 
-### 16.1 The Long Chain
+### 15.1 The Long Chain
 
 > A pipeline multiplies $n$ matrices with dimensions $p_0 \times p_1, \dots, p_{n-1} \times p_n$. Joining an $a \times b$ and a $b \times c$ matrix costs $abc$ multiplications. Find the cheapest parenthesisation. Here $n \le 200$ and $p_i \le 10^{4}$.
 
-### 16.2 The Coin Race
+### 15.2 The Coin Race
 
 > A row of $n$ coins lies on a table. Two players alternate taking the leftmost or rightmost coin, both playing optimally to maximise their own total. Report the first player's maximum guaranteed total. Here $n \le 1500$ and each coin is at most $10^{6}$.
 
-### 16.3 The Palindrome Repair
+### 15.3 The Palindrome Repair
 
 > A string of $n$ lower-case letters must be turned into a palindrome by inserting characters anywhere. Each insertion costs one operation. Find the minimum number of insertions. Here $n \le 2000$.
 
-### 16.4 The Rising Digits
+### 15.4 The Rising Digits
 
 > A number is called *rising* if its digits never decrease, reading left to right: $1123$ and $7$ are rising, $321$ and $101$ are not. Given $L$ and $R$, count the rising numbers in $[L, R]$. Here $1 \le L \le R \le 10^{18}$.
 
-### 16.5 The Weighted Ledger
+### 15.5 The Weighted Ledger
 
 > A ticket is *steady* if no two adjacent digits are equal. Given $L$ and $R$, compute the sum of all steady numbers in $[L, R]$, modulo $10^{9}+7$. Here $1 \le L \le R \le 10^{18}$.
 
-Problem 16.5 is the one that separates people who understand digit DP from people who have memorised a template: counting is not enough, because the answer needs the *sum*, which means the memoised value must carry both how many numbers and what they add up to. Work out how a completing suffix contributes to the total before writing code.
+Problem 15.5 is the one that separates people who understand digit DP from people who have memorised a template: counting is not enough, because the answer needs the *sum*, which means the memoised value must carry both how many numbers and what they add up to. Work out how a completing suffix contributes to the total before writing code.
 
 ---
 
@@ -618,6 +601,23 @@ Problem 16.5 is the one that separates people who understand digit DP from peopl
 8. The memo key must include every fact the future depends on, and the table must be sized for states the recursion visits, not just for states that can be valid.
 9. Ranges are prefix differences: `countUpTo(R) - countUpTo(L-1)`.
 10. Digit DP is fast and error-prone; range DP is slow and error-prone. Both reward a hand-checked small case.
+
+---
+
+## Common Mistakes & Pitfalls
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| interval answers are zero | table filled by $l$ then $r$ | fill by increasing length |
+| matrix chain returns $0$ | `dp[l][r]` not reset to `INF` | reset inside the length loop |
+| palindrome off by two on `aa` | `len == 2` not special-cased | handle it explicitly |
+| coin game reports a fraction | divided halves separately | `(total + advantage) / 2` |
+| digit DP counts too few numbers | leading zero treated as a digit | `started` flag or sentinel |
+| digit DP counts too many numbers | `tight` never released | `tight && d == lim` |
+| digit DP crashes at `last = -1` | memo indexed by `last` | index by `last + 1` |
+| second range query wrong | memo not cleared between calls | `memset` after setting `D` |
+| digit DP array overflow | memo sized for the target, not the maximum visited sum | size for `9 * len` |
+| substring vs subsequence | statement misread | contiguous ⇒ different DP |
 
 ---
 

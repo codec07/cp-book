@@ -585,48 +585,31 @@ The third row is why "two walkers" problems are always small: $c^{3}$ at $c = 10
 
 ---
 
-## 15. Pitfalls
-
-| Symptom | Cause | Fix |
-|---|---|---|
-| zeros everywhere | loops transposed relative to dependencies | rows downward, columns rightward |
-| paths through walls | skylight check after the start assignment | check first, then `continue` |
-| negative minimum cost | `LLONG_MAX` sentinel overflowed | use $4 \times 10^{18}$ |
-| double-counted meeting cell | two-walker gain missing `c1 != c2` | add the second cell only when distinct |
-| wrong answer for $r = 1$ or $c = 1$ | answer read from the wrong buffer after `swap` | trace the single-row case by hand |
-| memory limit exceeded at $1000 \times 1000$ | full `long long` table (8 MB) times layers | two rows, or `int` with modulus |
-| impossible states contributing | sentinel value used in arithmetic | skip states equal to the sentinel |
-| count overflows | `int` accumulation of residues | `long long`, reduce each step |
-| four-direction walk loops | DP used where shortest path is needed | BFS / Dijkstra |
-| joker dimension too large | modelling "how many uses remain" when a bit suffices | saturate at the boundary |
-
----
-
-## 16. Unsolved problems
+## 15. Unsolved problems
 
 Five problems. The first is the plain count at a larger size; the second changes the move set; the third adds a third traveller; the fourth reverses the objective; the fifth generalises the joker.
 
-### 16.1 The Wide Rooftop
+### 15.1 The Wide Rooftop
 
 > A courier crosses a rooftop of $r$ rows and $c$ columns, moving only east or south. Some cells are skylights and cannot be crossed. Count the monotone routes from the north-west corner to the south-east corner, modulo $10^9+7$. Both dimensions are at most $2000$, and the start and finish are walkable.
 
-### 16.2 The Mine Cart
+### 15.2 The Mine Cart
 
 > A cart travels through a rectangular mine from the north-west cell to the south-east cell. It may move east, south, or diagonally south-east, one cell per step. Every cell has a cost, charged on entry, including the entry and exit cells. Find the cheapest route. Both dimensions are at most $1000$, and costs are up to $10^{9}$.
 
-### 16.3 The Three Couriers
+### 15.3 The Three Couriers
 
 > Three couriers start together at the north-west cell of a field and travel to the south-east cell, each moving one cell east or south per step, all at the same time. Each cell holds a value, collected once no matter how many couriers pass through it. Maximise the total collected. The field is at most $30 \times 30$, and values are between $0$ and $10^{6}$.
 
-### 16.4 The Pyramid Ascent
+### 15.4 The Pyramid Ascent
 
 > A board is shaped like a triangle of $n$ rows, row $i$ containing $i$ numbers. A token starts at the single number in the top row, moves downward to one of the two adjacent numbers below, and continues to the bottom row, collecting every number it visits. Find the largest collectable total. There are at most $1000$ rows, and numbers are between $0$ and $10^{6}$.
 
-### 16.5 The Joker Path
+### 15.5 The Joker Path
 
 > A courier crosses an $r \times c$ grid from the north-west cell to the south-east cell, moving only east or south. Some cells are traps. The courier carries $k$ joker tokens; entering a trapped cell consumes one token, and entering a trapped cell with no tokens left is impossible. Count the valid routes modulo $10^9+7$. Here $r, c \le 100$ and $k \le 5$.
 
-Problem 16.3 is the one to budget time for: the state is three columns, the transition is eight combinations, and the double-count rule from §9 generalises in a way that is easy to get wrong for the pairwise cases.
+Problem 15.3 is the one to budget time for: the state is three columns, the transition is eight combinations, and the double-count rule from §9 generalises in a way that is easy to get wrong for the pairwise cases.
 
 ---
 
@@ -642,6 +625,23 @@ Problem 16.3 is the one to budget time for: the state is three columns, the tran
 8. Rolling arrays need care at the `swap` boundary; the answer lives in `prev` after the last swap.
 9. Four-direction movement destroys the topological order; that is BFS or Dijkstra, not DP.
 10. A surprising constraint (grids of size $50$ instead of $1000$) is the setter naming your intended state dimension.
+
+---
+
+## Common Mistakes & Pitfalls
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| zeros everywhere | loops transposed relative to dependencies | rows downward, columns rightward |
+| paths through walls | skylight check after the start assignment | check first, then `continue` |
+| negative minimum cost | `LLONG_MAX` sentinel overflowed | use $4 \times 10^{18}$ |
+| double-counted meeting cell | two-walker gain missing `c1 != c2` | add the second cell only when distinct |
+| wrong answer for $r = 1$ or $c = 1$ | answer read from the wrong buffer after `swap` | trace the single-row case by hand |
+| memory limit exceeded at $1000 \times 1000$ | full `long long` table (8 MB) times layers | two rows, or `int` with modulus |
+| impossible states contributing | sentinel value used in arithmetic | skip states equal to the sentinel |
+| count overflows | `int` accumulation of residues | `long long`, reduce each step |
+| four-direction walk loops | DP used where shortest path is needed | BFS / Dijkstra |
+| joker dimension too large | modelling "how many uses remain" when a bit suffices | saturate at the boundary |
 
 ---
 

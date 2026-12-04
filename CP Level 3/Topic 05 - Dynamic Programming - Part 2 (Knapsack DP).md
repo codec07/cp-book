@@ -516,44 +516,27 @@ The two columns that decide correctness are the recurrence and the loop directio
 
 ---
 
-## 15. Pitfalls worth a checklist
-
-| Symptom | Cause | Fix |
-|---|---|---|
-| unbounded answers from a 0/1 statement | capacity loop ascending | run it downwards |
-| 0/1 answers from an unbounded statement | capacity loop descending | run it upwards |
-| negative table values at large inputs | `int` overflow of values up to $10^{9}$ | `long long` |
-| wrong counts for repeated weights | deduplicating items that the statement treats as distinct | count by position, not by value |
-| bounded knapsack TLE | repeating the item $c_i$ times | binary splitting |
-| reconstruction mismatches the value | parents recorded only on strict improvement | record at the same branch as the value |
-| exact-sum answer wrong at small $S$ | initialised to $0$ instead of $-\infty$ | distinguish unreachable |
-| MLE at $n = 100$, $W = 10^{5}$ | 2D table of `long long` (80 MB) | one row |
-| infinite loop with zero weights | item of weight $0$ and positive value | strip weight-$0$ items first |
-| answer for "at most $W$" read from `dp[W]` only | unreachable states treated as zero | sum or use monotonicity |
-
----
-
-## 16. Unsolved problems
+## 15. Unsolved problems
 
 Five problems. All of them are knapsacks, but only one says so; the others need you to identify the capacity, the item, and the meaning of `dp`'s value.
 
-### 16.1 The Survey Kit
+### 15.1 The Survey Kit
 
 > A field survey can carry a total instrument weight of at most $W$ kilograms. There are $n$ instruments, each with a weight and a scientific value, and each may be taken or left behind. What is the largest total value the team can carry? There are at most $100$ instruments, the limit is at most $10^{5}$ kilograms, and values are up to $10^{9}$.
 
-### 16.2 The Fair Division
+### 15.2 The Fair Division
 
 > Two siblings must divide a collection of $n$ heirlooms between them. Each heirloom has a whole-number value and cannot be split. The siblings want the two shares to be as close as possible, so they need to know whether the collection can be divided into two parts of equal total value. Answer YES or NO. There are at most $200$ heirlooms, each worth at most $1000$.
 
-### 16.3 The Stamp Album
+### 15.3 The Stamp Album
 
 > A collector fills an album page of total value exactly $S$ using stamps drawn from a set of denominations, with an unlimited supply of each denomination. Every stamp counts the same, and the collector wants the fewest stamps that reach $S$ exactly. If $S$ cannot be reached, report $-1$. The target is at most $10^{5}$ and there are at most $200$ denominations.
 
-### 16.4 The Warehouse Order
+### 15.4 The Warehouse Order
 
 > A warehouse must ship a truckload of at most $W$ kilograms. There are $n$ product lines; line $i$ has a unit weight, a unit value, and a stock of $c_i$ units. Units are indivisible, and a line may be used partially. Maximise the value shipped. Here $n \le 100$, $W \le 10^{5}$, $c_i \le 10^{9}$, and values are up to $10^{6}$.
 
-### 16.5 The Museum Vault
+### 15.5 The Museum Vault
 
 > A museum stores $n$ artefacts in a vault with a weight limit $W$. Each artefact has a weight, and the curator wants to count the subsets whose total weight is at most $W$, modulo $10^9+7$. Two subsets are different if they contain different artefacts, even when weights coincide. There are at most $200$ artefacts and $W$ is at most $10^{5}$.
 
@@ -573,6 +556,23 @@ Five problems. All of them are knapsacks, but only one says so; the others need 
 8. When $W$ is huge, index the table by whichever of $n$, $W$, or total value is small - or use meet in the middle for $n \le 40$.
 9. Values up to $10^{9}$ with $n$ up to $100$ mean totals up to $10^{11}$: `long long` in the table, always.
 10. Every knapsack variant in the table of §14 differs by one of three things: the recurrence's combining operator, the loop direction, or the base case. Learn the three, not the nine rows.
+
+---
+
+## Common Mistakes & Pitfalls
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| unbounded answers from a 0/1 statement | capacity loop ascending | run it downwards |
+| 0/1 answers from an unbounded statement | capacity loop descending | run it upwards |
+| negative table values at large inputs | `int` overflow of values up to $10^{9}$ | `long long` |
+| wrong counts for repeated weights | deduplicating items that the statement treats as distinct | count by position, not by value |
+| bounded knapsack TLE | repeating the item $c_i$ times | binary splitting |
+| reconstruction mismatches the value | parents recorded only on strict improvement | record at the same branch as the value |
+| exact-sum answer wrong at small $S$ | initialised to $0$ instead of $-\infty$ | distinguish unreachable |
+| MLE at $n = 100$, $W = 10^{5}$ | 2D table of `long long` (80 MB) | one row |
+| infinite loop with zero weights | item of weight $0$ and positive value | strip weight-$0$ items first |
+| answer for "at most $W$" read from `dp[W]` only | unreachable states treated as zero | sum or use monotonicity |
 
 ---
 

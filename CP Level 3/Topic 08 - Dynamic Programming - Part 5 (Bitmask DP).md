@@ -616,49 +616,31 @@ Practical ceilings with a two-second limit: $n \le 20$ for the first two rows, $
 
 ---
 
-## 15. Pitfalls
-
-| Symptom | Cause | Fix |
-|---|---|---|
-| answer off by one path | `dp[0][0]` used as start | start from `dp[1][0]` |
-| tours that skip the start | masks without bit $0$ scanned | `if (!(mask & 1)) continue;` |
-| infinite loop in partition DP | submask loop reaches `0` | loop while `sub` is nonzero |
-| wrong partition count | same partition generated many times | strip the lowest bit's group |
-| SOS double counts | mask loop outer, bit loop inner | bit loop outer |
-| negative minimum | `INF` plus cost overflowed | keep `INF` below `LLONG_MAX/4` |
-| `1 << n` is zero or negative | $n \ge 31$ | impossible for DP; check the bound |
-| bit removal adds a bit | `mask ^ (1<<i)` on an absent bit | `mask & ~(1<<i)` |
-| count wraps to negative | `int` accumulator | `long long` accumulator |
-| memory limit exceeded | `dp[1<<n][n]` as `long long` | flat array, narrower type, or meet in the middle |
-| table too slow by 10x | hand-written popcount | `__builtin_popcount` |
-
----
-
-## 16. Unsolved problems
+## 15. Unsolved problems
 
 Five problems. The first three are the core patterns with different stories; the fourth pushes $3^{n}$; the fifth pushes $n 2^{n}$.
 
-### 16.1 The Exam Seating
+### 15.1 The Exam Seating
 
 > An exam hall has $n$ students and $n$ desks. Assigning student $i$ to desk $j$ produces a noise level $c_{ij}$. Each student must take exactly one desk and each desk must hold exactly one student. Minimise the total noise. Here $n \le 20$ and $c_{ij} \le 10^{9}$.
 
-### 16.2 The Night Round
+### 15.2 The Night Round
 
 > A night bus must leave the depot, visit $n$ stops exactly once each, and return to the depot. Travel times $t_{ij}$ are given and are not symmetric. Find the minimum total travel time. Here $n \le 16$ and $t_{ij} \le 10^{6}$.
 
-### 16.3 The Grand Tour
+### 15.3 The Grand Tour
 
 > A directed map has $n$ junctions and $m$ one-way roads. A tour starts at junction $1$, ends at junction $n$, and passes through every junction exactly once. Count the tours modulo $10^{9}+7$. Here $n \le 18$ and $m \le n(n-1)$.
 
-### 16.4 The Inspection Teams
+### 15.4 The Inspection Teams
 
 > A factory has $n$ workers and a list of pairs who cannot inspect together. Split the workers into the fewest teams such that no team contains a forbidden pair. Report the number of teams. Here $n \le 16$.
 
-### 16.5 The Subset Ledger, Extended
+### 15.5 The Subset Ledger, Extended
 
 > A ledger has $2^{n}$ entries indexed by subsets of $n$ item types, with weights between $0$ and $10^{6}$. For every subset $mask$, report how many of its subsets have total weight at most $K$. Here $n \le 20$ and $K \le 10^{9}$.
 
-Problem 16.5 needs a merge rule other than plain addition: for each mask you need a *distribution* of subset sums, which does not fit in one number. The trick is that the answer for a superset can be built from the answers for its subsets only if you keep more than a count - think about whether you need the count of sums, a sorted list, or a different parameterisation before writing code.
+Problem 15.5 needs a merge rule other than plain addition: for each mask you need a *distribution* of subset sums, which does not fit in one number. The trick is that the answer for a superset can be built from the answers for its subsets only if you keep more than a count - think about whether you need the count of sums, a sorted list, or a different parameterisation before writing code.
 
 ---
 
@@ -674,6 +656,24 @@ Problem 16.5 needs a merge rule other than plain addition: for each mask you nee
 8. Memory, not time, is the usual killer: $2^{n} n$ `long long` is $160$ MB at $n = 20$.
 9. At $n = 40$ the answer is meet in the middle, not a bigger table.
 10. `1 << n` is only safe while $n < 31$; parenthesise every shift, and use `mask & ~(1 << i)` to clear a bit.
+
+---
+
+## Common Mistakes & Pitfalls
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| answer off by one path | `dp[0][0]` used as start | start from `dp[1][0]` |
+| tours that skip the start | masks without bit $0$ scanned | `if (!(mask & 1)) continue;` |
+| infinite loop in partition DP | submask loop reaches `0` | loop while `sub` is nonzero |
+| wrong partition count | same partition generated many times | strip the lowest bit's group |
+| SOS double counts | mask loop outer, bit loop inner | bit loop outer |
+| negative minimum | `INF` plus cost overflowed | keep `INF` below `LLONG_MAX/4` |
+| `1 << n` is zero or negative | $n \ge 31$ | impossible for DP; check the bound |
+| bit removal adds a bit | `mask ^ (1<<i)` on an absent bit | `mask & ~(1<<i)` |
+| count wraps to negative | `int` accumulator | `long long` accumulator |
+| memory limit exceeded | `dp[1<<n][n]` as `long long` | flat array, narrower type, or meet in the middle |
+| table too slow by 10x | hand-written popcount | `__builtin_popcount` |
 
 ---
 
