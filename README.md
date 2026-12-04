@@ -12,7 +12,7 @@ This is not a syntax reference and it is not a problem archive. It is a **book y
 |---|---|---|
 | New to C++ and contests | [Chapter 1 — CPP for CP](CPP%20for%20CP/README.md) | [Chapter 2 — CP Level 1](CP%20Level%201/README.md) |
 | Comfortable with C++, new to CP | [Chapter 2 - CP Level 1](CP%20Level%201/README.md) | [Chapter 3 - CP Level 2](CP%20Level%202/README.md) |
-| Solving Div. 2 A–B, stuck at C | [Chapter 3 - CP Level 2](CP%20Level%202/README.md) | Chapter 4 |
+| Solving Div. 2 A–B, stuck at C | [Chapter 3 - CP Level 2](CP%20Level%202/README.md) | [Chapter 4 - CP Level 3](CP%20Level%203/README.md) |
 | Preparing for ICPC regionals | [Chapter 6 — CP Level 5](#chapter-map) | Chapter 9 |
 
 ---
@@ -39,7 +39,7 @@ Every topic file follows the same contract:
 | 1 | CPP for CP | `CPP for CP/` | 15 | **Complete** |
 | 2 | [CP Level 1](CP%20Level%201/README.md) | `CP Level 1/` | 11 | **Complete** |
 | 3 | [CP Level 2](CP%20Level%202/README.md) | `CP Level 2/` | 9 | **Complete** |
-| 4 | CP Level 3 | `CP Level 3/` | 11 | Planned |
+| 4 | [CP Level 3](CP%20Level%203/README.md) | `CP Level 3/` | 11 | **Complete** |
 | 5 | CP Level 4 | `CP Level 4/` | 11 | Planned |
 | 6 | CP Level 5 | `CP Level 5/` | 10 | Planned |
 | 7 | CP Level 6 | `CP Level 6/` | 11 | Planned |
@@ -133,7 +133,7 @@ g++ -std=c++17 -g -fsanitize=address,undefined -D_GLIBCXX_DEBUG -o sol sol.cpp
 - [x] Chapter 1 — CPP for CP (15/15 topics, ~13,450 lines, 510 code blocks)
 - [x] Chapter 2 — CP Level 1 (11/11 topics, ~7,370 lines, 140 code blocks)
 - [x] Chapter 3 - CP Level 2 (9/9 topics, ~7,330 lines, 110 code blocks, 70 verified programs)
-- [ ] Chapter 4 — CP Level 3
+- [x] Chapter 4 - CP Level 3 (11/11 topics, ~8,310 lines, 115 code blocks, 65 verified programs, 65 solved + 98 unsolved problems)
 - [ ] Chapter 5 — CP Level 4
 - [ ] Chapter 6 — CP Level 5
 - [ ] Chapter 7 — CP Level 6
