@@ -88,9 +88,9 @@ Two details are easy to miss. First, the path is built **backwards**, so it must
 
 ## 4. Solved Problem 1 — The Courier's Route
 
-> **Statement.** The northern provinces are connected by two-way roads, and every road takes exactly one day to travel regardless of its length. A courier must carry a sealed ledger from the capital, city $1$, to the port, city $n$. She will not waste a day, so she wants a route using the fewest roads; if several such routes exist, any one of them is acceptable. The border office also needs the list of cities on the route, in travel order, so that the checkpoints can be staffed.
+> **Statement.** The northern provinces are connected by two-way roads, and every road takes exactly one day to travel regardless of its length. A courier must carry a sealed ledger from the capital to the port. She will not waste a day, so she wants a route using the fewest roads; if several such routes exist, any one of them is acceptable. The border office also needs the list of cities on the route, in travel order, so that the checkpoints can be staffed.
 >
-> The road network is given as $m$ pairs of cities. It is possible that the port cannot be reached at all. Here $1 \le n \le 2 \cdot 10^{5}$ and $0 \le m \le 2 \cdot 10^{5}$.
+> The first line contains $n$ and $m$. The next $m$ lines each contain two cities joined by a road. The last line contains the capital $s$ and the port $t$. It is possible that the port cannot be reached at all. Here $1 \le n \le 2 \cdot 10^{5}$ and $0 \le m \le 2 \cdot 10^{5}$.
 
 <details>
 <summary>Solution</summary>

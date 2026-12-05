@@ -1,6 +1,6 @@
 # Chapter 5 - CP Level 4
 
-> **Part 1 of 3 complete · 3 of 11 topics · 2,478 lines · 18,804 words · 34 code blocks · 15 complete programs · ≈ 1.5 hours of reading**
+> **Part 1 of 3 complete · 3 of 11 topics · 2,478 lines · 18,820 words · 34 code blocks · 15 complete programs · ≈ 1.5 hours of reading**
 
 Chapter 5 is where graph theory stops being "BFS and DFS" and becomes a toolbox. The first half is about **structure**: how distance behaves when every edge costs one, how to maintain a partition under merges, and how to linearise a set of dependencies. The second half is about **weights and data structures**: Dijkstra, minimum spanning trees, sorted sets, stacks, sliding windows, and Fenwick trees.
 
@@ -18,7 +18,7 @@ Part 1 covers the three foundations. Every solved problem is written as contest 
 | 02 | [Graph Theory Intermediate Part 2](Topic%2002%20-%20Graph%20Theory%20Intermediate%20-%20Part%202%20%28Disjoint%20Set%20Union%29.md) | Union by size, path compression, component counts, parity DSU, offline reverse time, grid activation | 20 | 931 | 30 min |
 | 03 | [Graph Theory Intermediate Part 3](Topic%2003%20-%20Graph%20Theory%20Intermediate%20-%20Part%203%20%28Topological%20Sort%29.md) | Kahn's algorithm, cycle extraction, lexicographic order, DP on a DAG, uniqueness | 19 | 773 | 28 min |
 
-**Totals:** 3 topics · 58 sections · 2,478 lines · 18,804 words · 34 `cpp` blocks · **15 complete programs compiled and run against the output shown** · 15 collapsible solutions · 15 unsolved problems.
+**Totals:** 3 topics · 58 sections · 2,478 lines · 18,820 words · 34 `cpp` blocks · **15 complete programs compiled and run against the output shown** · 15 collapsible solutions · 15 unsolved problems.
 
 ---
 
