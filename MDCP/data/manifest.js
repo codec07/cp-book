@@ -1,19 +1,19 @@
 window.MDCP_MANIFEST = {
-  "generatedAt": "2026-12-04T12:28:12Z",
+  "generatedAt": "2026-12-05T00:48:27Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
-    "chapters": 4,
-    "topics": 46,
-    "pages": 50,
-    "words": 272200,
-    "minutes": 1296,
-    "hours": 21.6,
-    "sections": 923,
-    "codeBlocks": 875,
-    "programs": 377,
-    "solutions": 108
+    "chapters": 5,
+    "topics": 49,
+    "pages": 54,
+    "words": 292130,
+    "minutes": 1391,
+    "hours": 23.2,
+    "sections": 989,
+    "codeBlocks": 909,
+    "programs": 392,
+    "solutions": 123
   },
   "chapters": [
     {
@@ -713,6 +713,70 @@ window.MDCP_MANIFEST = {
         "programs": 0,
         "solutions": 1
       }
+    },
+    {
+      "id": "ch5",
+      "index": 5,
+      "folder": "CP Level 4",
+      "title": "CP Level 4",
+      "heading": "Chapter 5 - CP Level 4",
+      "accent": "#f472b6",
+      "topics": [
+        {
+          "path": "CP Level 4/Topic 01 - Graph Theory Intermediate - Part 1 (Shortest Paths on Unweighted Graphs).md",
+          "number": 1,
+          "label": "Graph Theory Intermediate - Part 1 (Shortest Paths on Unweighted Graphs)",
+          "title": "Topic 01 — Graph Theory Intermediate Part 1: Shortest Paths on Unweighted Graphs",
+          "kind": "topic",
+          "words": 6616,
+          "minutes": 32,
+          "sections": 19,
+          "codeBlocks": 9,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 02 - Graph Theory Intermediate - Part 2 (Disjoint Set Union).md",
+          "number": 2,
+          "label": "Graph Theory Intermediate - Part 2 (Disjoint Set Union)",
+          "title": "Topic 02 — Graph Theory Intermediate Part 2: Disjoint Set Union",
+          "kind": "topic",
+          "words": 6360,
+          "minutes": 30,
+          "sections": 20,
+          "codeBlocks": 15,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 03 - Graph Theory Intermediate - Part 3 (Topological Sort).md",
+          "number": 3,
+          "label": "Graph Theory Intermediate - Part 3 (Topological Sort)",
+          "title": "Topic 03 — Graph Theory Intermediate Part 3: Topological Sort",
+          "kind": "topic",
+          "words": 5809,
+          "minutes": 28,
+          "sections": 19,
+          "codeBlocks": 10,
+          "programs": 5,
+          "solutions": 5
+        }
+      ],
+      "words": 19930,
+      "minutes": 95,
+      "overview": {
+        "path": "CP Level 4/README.md",
+        "number": 0,
+        "label": "Chapter overview",
+        "title": "Chapter 5 - CP Level 4",
+        "kind": "chapter",
+        "words": 1145,
+        "minutes": 5,
+        "sections": 8,
+        "codeBlocks": 0,
+        "programs": 0,
+        "solutions": 0
+      }
     }
   ],
   "flat": [
@@ -1361,6 +1425,57 @@ window.MDCP_MANIFEST = {
       "minutes": 20,
       "words": 4179,
       "order": 49
+    },
+    {
+      "path": "CP Level 4/README.md",
+      "title": "Chapter 5 - CP Level 4",
+      "label": "Chapter overview",
+      "kind": "chapter",
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 5,
+      "words": 1145,
+      "order": 50
+    },
+    {
+      "path": "CP Level 4/Topic 01 - Graph Theory Intermediate - Part 1 (Shortest Paths on Unweighted Graphs).md",
+      "title": "Topic 01 — Graph Theory Intermediate Part 1: Shortest Paths on Unweighted Graphs",
+      "label": "Graph Theory Intermediate - Part 1 (Shortest Paths on Unweighted Graphs)",
+      "kind": "topic",
+      "number": 1,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 32,
+      "words": 6616,
+      "order": 51
+    },
+    {
+      "path": "CP Level 4/Topic 02 - Graph Theory Intermediate - Part 2 (Disjoint Set Union).md",
+      "title": "Topic 02 — Graph Theory Intermediate Part 2: Disjoint Set Union",
+      "label": "Graph Theory Intermediate - Part 2 (Disjoint Set Union)",
+      "kind": "topic",
+      "number": 2,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 30,
+      "words": 6360,
+      "order": 52
+    },
+    {
+      "path": "CP Level 4/Topic 03 - Graph Theory Intermediate - Part 3 (Topological Sort).md",
+      "title": "Topic 03 — Graph Theory Intermediate Part 3: Topological Sort",
+      "label": "Graph Theory Intermediate - Part 3 (Topological Sort)",
+      "kind": "topic",
+      "number": 3,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 28,
+      "words": 5809,
+      "order": 53
     }
   ]
 };
