@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:48:27Z",
+  "generatedAt": "2026-12-05T00:51:18Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
@@ -7,7 +7,7 @@
     "chapters": 5,
     "topics": 49,
     "pages": 54,
-    "words": 292130,
+    "words": 292149,
     "minutes": 1391,
     "hours": 23.2,
     "sections": 989,
@@ -728,7 +728,7 @@
           "label": "Graph Theory Intermediate - Part 1 (Shortest Paths on Unweighted Graphs)",
           "title": "Topic 01 — Graph Theory Intermediate Part 1: Shortest Paths on Unweighted Graphs",
           "kind": "topic",
-          "words": 6616,
+          "words": 6635,
           "minutes": 32,
           "sections": 19,
           "codeBlocks": 9,
@@ -762,7 +762,7 @@
           "solutions": 5
         }
       ],
-      "words": 19930,
+      "words": 19949,
       "minutes": 95,
       "overview": {
         "path": "CP Level 4/README.md",
@@ -1448,7 +1448,7 @@
       "chapterIndex": 5,
       "accent": "#f472b6",
       "minutes": 32,
-      "words": 6616,
+      "words": 6635,
       "order": 51
     },
     {

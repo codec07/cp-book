@@ -172,7 +172,7 @@ int main() {
 1 3 6 7 8 9
 ```
 
-The direct-looking road $1 \to 9$ does not exist; the shortest route uses five roads. The route through $2$ and $5$, namely $1, 2, 5, 6, 7, 8, 9$, uses six, so the BFS answer is strictly better. The choice between the two five-road routes is settled by adjacency order: city $3$ is listed before city $2$ in the input, so it is discovered first.
+There is no direct road from $1$ to $9$; the shortest route uses five roads. The tempting route through $2$ and $5$, namely $1, 2, 5, 6, 7, 8, 9$, uses six, because from $5$ the only way onward is back through $6$. The route through $3$ reaches $6$ in two roads and then follows the chain $6, 7, 8, 9$, for five in total. BFS finds it because it discovers $6$ at distance $2$, before any longer route can reach the same city.
 
 **Complexity.** $O(n + m)$ time and memory.
 
