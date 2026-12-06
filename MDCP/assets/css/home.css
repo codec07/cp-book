@@ -533,6 +533,133 @@
   overflow: hidden;
 }
 
+/* ---------- quick info ---------- */
+
+#quick-info { scroll-margin-top: calc(var(--nav-h) + 24px); }
+
+.qi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.qi-card {
+  position: relative;
+  padding: 28px 26px 26px;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-lg);
+  background:
+    radial-gradient(520px 200px at 0% 0%, rgba(110, 231, 183, .06), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, .026), rgba(255, 255, 255, .006));
+  overflow: hidden;
+}
+.qi-author {
+  background:
+    radial-gradient(520px 200px at 0% 0%, rgba(96, 165, 250, .07), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, .026), rgba(255, 255, 255, .006));
+}
+
+.qi-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--mint);
+  border: 1px solid rgba(110, 231, 183, .2);
+  background: rgba(110, 231, 183, .08);
+  margin-bottom: 18px;
+}
+.qi-author .qi-icon {
+  color: var(--blue);
+  border-color: rgba(96, 165, 250, .22);
+  background: rgba(96, 165, 250, .08);
+}
+.qi-icon svg { width: 21px; height: 21px; }
+
+.qi-card h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.3;
+}
+
+.qi-card p {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.7;
+}
+.qi-card p strong { color: var(--text-2); font-weight: 600; }
+.qi-card p a {
+  color: #8fd6ff;
+  text-decoration: underline;
+  text-decoration-color: rgba(143, 214, 255, .3);
+  text-underline-offset: 2.5px;
+  transition: color .16s, text-decoration-color .16s;
+}
+.qi-card p a:hover { color: #bfe8ff; text-decoration-color: rgba(191, 232, 255, .8); }
+
+.qi-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 18px;
+  color: var(--mint);
+  font-size: .82rem;
+  font-weight: 650;
+  letter-spacing: -.005em;
+}
+.qi-author .qi-link { color: var(--blue); }
+.qi-link svg { width: 13px; height: 13px; }
+.qi-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.qi-warning {
+  margin-top: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 22px;
+  border: 1px solid rgba(251, 113, 133, .26);
+  border-radius: var(--r);
+  background:
+    linear-gradient(90deg, rgba(251, 113, 133, .09), rgba(251, 113, 133, .025));
+}
+
+.qi-warning-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 10px;
+  color: var(--rose);
+  border: 1px solid rgba(251, 113, 133, .25);
+  background: rgba(251, 113, 133, .1);
+}
+.qi-warning-icon svg { width: 19px; height: 19px; }
+
+.qi-warning p {
+  margin-top: 4px;
+  color: #d8a6ae;
+  font-size: .84rem;
+  line-height: 1.68;
+}
+.qi-warning p.qi-warning-title {
+  margin-top: 0;
+  color: #ffd4da;
+  font-size: .92rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.qi-warning p a {
+  color: #ffd4da;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 212, 218, .35);
+  text-underline-offset: 2px;
+}
+.qi-warning p a:hover { text-decoration-color: rgba(255, 212, 218, .8); }
+
 /* ---------- continue card ---------- */
 
 .continue-card {
@@ -615,7 +742,9 @@
 @media (max-width: 760px) {
   .hero h1 { font-size: clamp(2.2rem, 9vw, 3rem); }
   .section { margin-top: 72px; }
-  .feature-grid, .chapter-grid { grid-template-columns: 1fr; }
+  .feature-grid, .chapter-grid, .qi-grid { grid-template-columns: 1fr; }
+  .qi-card { padding: 24px 22px; }
+  .qi-warning { padding: 18px; }
   .cta { padding: 48px 22px; margin-top: 72px; }
   .continue-card { flex-wrap: wrap; }
   .continue-card .btn { margin-left: 0; width: 100%; }
