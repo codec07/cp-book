@@ -1,0 +1,23 @@
+# Netlify configuration for MDCP.
+#
+# The reader fetches the book's .md files from the repository root
+# (MDCP.contentRoot = "../"), so the publish directory must be the root,
+# not MDCP/ itself.
+
+[build]
+  publish = "."
+
+# Opening the bare domain should land on the Home page. Netlify serves the
+# app at the lower-case path /mdcp/ and redirects /MDCP/ there, so point the
+# root at the path it actually serves.
+[[redirects]]
+  from = "/"
+  to = "/mdcp/"
+  status = 302
+
+# The manifest is rewritten on every content push. Do not let browsers keep
+# an old copy: the tree and page counts would be stale until a hard refresh.
+[[headers]]
+  for = "/mdcp/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
