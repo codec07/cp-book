@@ -1,6 +1,6 @@
 # Chapter 5 - CP Level 4
 
-> **Part 2 of 4 complete · 5 of 11 topics · 4,392 lines · 35,517 words · 52 code blocks · 25 complete programs · ≈ 2.8 hours of reading**
+> **Part 2 of 4 complete · 5 of 11 topics · 4,392 lines · 35,578 words · 52 code blocks · 25 complete programs · ≈ 2.8 hours of reading**
 
 Chapter 5 is where graph theory stops being "BFS and DFS" and becomes a toolbox. The first half is about **structure**: how distance behaves when every edge costs one, how to maintain a partition under merges, and how to linearise a set of dependencies. The second half is about **weights and data structures**: Dijkstra, minimum spanning trees, sorted sets, stacks, sliding windows, and Fenwick trees.
 
@@ -22,9 +22,9 @@ Every solved problem is written as contest prose — a story, decoys, one paragr
 | 04 | [Graph Theory Intermediate Part 4](Topic%2004%20-%20Graph%20Theory%20Intermediate%20-%20Part%204%20%28Shortest%20Paths%20with%20Non-Negative%20Weights%29.md) | Dijkstra and its proof, lazy deletion, path reconstruction, state layers, grids, required edges, time windows | 19 | 896 | 37 min |
 | 05 | [Graph Theory Intermediate Part 5](Topic%2005%20-%20Graph%20Theory%20Intermediate%20-%20Part%205%20%28Minimum%20Spanning%20Trees%29.md) | Kruskal, Prim, cut and cycle properties, MST uniqueness, bottleneck paths, one free edge, dense Prim | 20 | 1,018 | 43 min |
 
-**Totals:** 5 topics · 97 sections · 4,392 lines · 35,517 words · 52 `cpp` blocks · **25 complete programs compiled and run against the output shown** · 25 collapsible solutions · 25 unsolved problems.
+**Totals:** 5 topics · 97 sections · 4,392 lines · 35,578 words · 52 `cpp` blocks · **25 complete programs compiled and run against the output shown** · 25 collapsible solutions · 25 unsolved problems.
 
-Part 2 alone adds 2 topics · 39 sections · 1,914 lines · 16,697 words · 18 `cpp` blocks · 10 complete programs · 10 solved problems · 10 unsolved problems.
+Part 2 alone adds 2 topics · 39 sections · 1,914 lines · 16,758 words · 18 `cpp` blocks · 10 complete programs · 10 solved problems · 10 unsolved problems.
 
 ---
 

@@ -102,7 +102,7 @@ while (!pq.empty()) {
 }
 ```
 
-The stale check `if (d != dist[u]) continue;` is what makes lazy deletion correct. Distances only decrease, so an old pair has `d > dist[u]` and is skipped. If you forget the check, the algorithm still runs but may relax edges using obsolete distances, which can produce wrong answers when a vertex's distance has been improved since the pair was pushed. It also wastes time proportional to the number of pushes.
+The stale check `if (d != dist[u]) continue;` is what keeps lazy deletion efficient. Distances only decrease, so an old pair has `d > dist[u]` and is skipped. If you forget the check, the pure relaxation loop still computes correct distances on a non-negative graph — a worse label cannot improve a vertex that the better label will reach — but it processes obsolete entries and can waste time proportional to the number of pushes. The check matters even more if you add a `settled` flag: a stale entry must be discarded **before** the flag is set, or a vertex can be finalised with an old distance.
 
 **Path reconstruction.** Store a parent whenever a relaxation succeeds:
 
@@ -264,7 +264,7 @@ Warehouse $3$ is isolated, so its distance stays at infinity and the parent walk
 
 ### The trap
 
-The classic wrong answer is to use `int` for `dist`. With $2 \cdot 10^5$ edges of weight $10^9$, a path can reach $2 \cdot 10^{14}$, and an `int` wraps to a negative number. The second trap is dropping the stale check: the algorithm often still works on small inputs, but it may relax edges from a vertex whose recorded distance has already been improved, and it can miss the true shortest path in graphs with many competing routes.
+The classic wrong answer is to use `int` for `dist`. With $2 \cdot 10^5$ edges of weight $10^9$, a path can reach $2 \cdot 10^{14}$, and an `int` wraps to a negative number. The second trap is dropping the stale check and then adding a `settled` flag without ordering the two. In the pure loop above, an obsolete entry cannot produce a distance that is too small, so the answer stays correct; it only costs time. But if you mark a vertex settled as soon as any entry is popped, a stale entry can finalise it too early. Discard stale entries before settling.
 
 The third trap is path reconstruction on an unreachable target. If `dist[t]` is infinity, the parent chain may not reach $s$, and a naive loop can walk past the array. Check reachability first. Finally, remember that the input here is undirected; if the statement says one-way, remove the second `push_back` and the problem changes completely.
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:16:24Z",
+  "generatedAt": "2026-12-06T02:18:28Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
@@ -7,7 +7,7 @@
     "chapters": 5,
     "topics": 51,
     "pages": 56,
-    "words": 309662,
+    "words": 309723,
     "minutes": 1475,
     "hours": 24.6,
     "sections": 1029,
@@ -767,7 +767,7 @@
           "label": "Graph Theory Intermediate - Part 4 (Shortest Paths with Non-Negative Weights)",
           "title": "Topic 04 — Graph Theory Intermediate Part 4: Shortest Paths with Non-Negative Weights",
           "kind": "topic",
-          "words": 7751,
+          "words": 7812,
           "minutes": 37,
           "sections": 19,
           "codeBlocks": 9,
@@ -788,7 +788,7 @@
           "solutions": 5
         }
       ],
-      "words": 37462,
+      "words": 37523,
       "minutes": 179,
       "overview": {
         "path": "CP Level 4/README.md",
@@ -1513,7 +1513,7 @@
       "chapterIndex": 5,
       "accent": "#f472b6",
       "minutes": 37,
-      "words": 7751,
+      "words": 7812,
       "order": 54
     },
     {
