@@ -1,19 +1,19 @@
 window.MDCP_MANIFEST = {
-  "generatedAt": "2026-12-06T02:18:28Z",
+  "generatedAt": "2026-12-06T09:23:21Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
     "chapters": 5,
-    "topics": 51,
-    "pages": 56,
-    "words": 309723,
-    "minutes": 1475,
-    "hours": 24.6,
-    "sections": 1029,
-    "codeBlocks": 927,
-    "programs": 402,
-    "solutions": 133
+    "topics": 55,
+    "pages": 60,
+    "words": 334155,
+    "minutes": 1592,
+    "hours": 26.5,
+    "sections": 1097,
+    "codeBlocks": 976,
+    "programs": 422,
+    "solutions": 153
   },
   "chapters": [
     {
@@ -786,18 +786,70 @@ window.MDCP_MANIFEST = {
           "codeBlocks": 9,
           "programs": 5,
           "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 06 - Data Structures Intermediate - Part 1 (Operations on Sorted Set and Sorted Sets with Custom Comparators).md",
+          "number": 6,
+          "label": "Data Structures Intermediate - Part 1 (Operations on Sorted Set and Sorted Sets with Custom Comparators)",
+          "title": "Topic 06 — Data Structures Intermediate Part 1: Sorted Sets and Custom Comparators",
+          "kind": "topic",
+          "words": 6216,
+          "minutes": 30,
+          "sections": 16,
+          "codeBlocks": 12,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 07 - Data Structures Intermediate - Part 2 (Stacks).md",
+          "number": 7,
+          "label": "Data Structures Intermediate - Part 2 (Stacks)",
+          "title": "Topic 07 — Data Structures Intermediate Part 2: Stacks",
+          "kind": "topic",
+          "words": 6187,
+          "minutes": 29,
+          "sections": 19,
+          "codeBlocks": 14,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 08 - Data Structures Intermediate - Part 3 (Sliding Window).md",
+          "number": 8,
+          "label": "Data Structures Intermediate - Part 3 (Sliding Window)",
+          "title": "Topic 08 — Data Structures Intermediate Part 3: Sliding Window",
+          "kind": "topic",
+          "words": 5216,
+          "minutes": 25,
+          "sections": 17,
+          "codeBlocks": 13,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 09 - Data Structures Intermediate - Part 4 (Point Update Range Sum).md",
+          "number": 9,
+          "label": "Data Structures Intermediate - Part 4 (Point Update Range Sum)",
+          "title": "Topic 09 — Data Structures Intermediate Part 4: Point Update, Range Sum",
+          "kind": "topic",
+          "words": 5911,
+          "minutes": 28,
+          "sections": 16,
+          "codeBlocks": 10,
+          "programs": 5,
+          "solutions": 5
         }
       ],
-      "words": 37523,
-      "minutes": 179,
+      "words": 61955,
+      "minutes": 296,
       "overview": {
         "path": "CP Level 4/README.md",
         "number": 0,
         "label": "Chapter overview",
         "title": "Chapter 5 - CP Level 4",
         "kind": "chapter",
-        "words": 1945,
-        "minutes": 9,
+        "words": 2847,
+        "minutes": 14,
         "sections": 9,
         "codeBlocks": 0,
         "programs": 0,
@@ -1460,8 +1512,8 @@ window.MDCP_MANIFEST = {
       "chapter": "CP Level 4",
       "chapterIndex": 5,
       "accent": "#f472b6",
-      "minutes": 9,
-      "words": 1945,
+      "minutes": 14,
+      "words": 2847,
       "order": 50
     },
     {
@@ -1528,6 +1580,58 @@ window.MDCP_MANIFEST = {
       "minutes": 43,
       "words": 8946,
       "order": 55
+    },
+    {
+      "path": "CP Level 4/Topic 06 - Data Structures Intermediate - Part 1 (Operations on Sorted Set and Sorted Sets with Custom Comparators).md",
+      "title": "Topic 06 — Data Structures Intermediate Part 1: Sorted Sets and Custom Comparators",
+      "label": "Data Structures Intermediate - Part 1 (Operations on Sorted Set and Sorted Sets with Custom Comparators)",
+      "kind": "topic",
+      "number": 6,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 30,
+      "words": 6216,
+      "order": 56
+    },
+    {
+      "path": "CP Level 4/Topic 07 - Data Structures Intermediate - Part 2 (Stacks).md",
+      "title": "Topic 07 — Data Structures Intermediate Part 2: Stacks",
+      "label": "Data Structures Intermediate - Part 2 (Stacks)",
+      "kind": "topic",
+      "number": 7,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 29,
+      "words": 6187,
+      "order": 57
+    },
+    {
+      "path": "CP Level 4/Topic 08 - Data Structures Intermediate - Part 3 (Sliding Window).md",
+      "title": "Topic 08 — Data Structures Intermediate Part 3: Sliding Window",
+      "label": "Data Structures Intermediate - Part 3 (Sliding Window)",
+      "kind": "topic",
+      "number": 8,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 25,
+      "words": 5216,
+      "order": 58
+    },
+    {
+      "path": "CP Level 4/Topic 09 - Data Structures Intermediate - Part 4 (Point Update Range Sum).md",
+      "title": "Topic 09 — Data Structures Intermediate Part 4: Point Update, Range Sum",
+      "label": "Data Structures Intermediate - Part 4 (Point Update Range Sum)",
+      "kind": "topic",
+      "number": 9,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 28,
+      "words": 5911,
+      "order": 59
     }
   ]
 };

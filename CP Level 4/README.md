@@ -1,14 +1,14 @@
 # Chapter 5 - CP Level 4
 
-> **Part 2 of 4 complete · 5 of 11 topics · 4,392 lines · 35,578 words · 52 code blocks · 25 complete programs · ≈ 2.8 hours of reading**
+> **Part 3 of 4 complete · 9 of 11 topics · 7,523 lines · 59,108 words · 101 code blocks · 45 complete programs · ≈ 4.7 hours of reading**
 
-Chapter 5 is where graph theory stops being "BFS and DFS" and becomes a toolbox. The first half is about **structure**: how distance behaves when every edge costs one, how to maintain a partition under merges, and how to linearise a set of dependencies. The second half is about **weights and data structures**: Dijkstra, minimum spanning trees, sorted sets, stacks, sliding windows, and Fenwick trees.
+Chapter 5 is where graph theory stops being "BFS and DFS" and becomes a toolbox, and where the standard containers stop being incidental. The first half is about **structure**: how distance behaves when every edge costs one, how to maintain a partition under merges, and how to linearise a set of dependencies. The second half is about **weights and ordered data**: Dijkstra, minimum spanning trees, sorted sets, stacks, sliding windows, Fenwick trees, and segment trees.
 
-Part 2 completes the graph-theory section. Topic 04 replaces the BFS queue with a priority queue and shows exactly where non-negative weights enter the proof. Topic 05 asks for the cheapest way to connect everything, and answers it twice — Kruskal with DSU, Prim with a heap — before using the tree for uniqueness, bottleneck paths, and free-edge problems.
+Part 3 completes the data-structures section. Topic 06 makes order dynamic with `set`, `multiset`, and `map`, including custom comparators and interval merging. Topic 07 turns the stack into a linear-time engine for next-greater, largest-rectangle, and trapped-water problems. Topic 08 moves a window instead of rescanning it. Topic 09 makes range sums survive point updates, then uses the same trees for inversions and order statistics.
 
 Every solved problem is written as contest prose — a story, decoys, one paragraph that matters — with the solution folded behind a disclosure triangle. The constraints are the only hint, which is exactly what a judge gives you.
 
-> **Status.** Topics 01–05 are complete, compiled, and verified. Topics 06–09 — sorted sets with custom comparators, stacks, sliding window, and point-update/range-sum — are scheduled for Part 3. The twenty-problem solved set and the fifty-problem unsolved set follow in Part 4.
+> **Status.** Topics 01–09 are complete, compiled, and verified. The twenty-problem Level 4 solved set and the fifty-problem Level 4 unsolved set follow in Part 4. The chapter README will be rewritten once more at the end of Part 4.
 
 ---
 
@@ -21,41 +21,70 @@ Every solved problem is written as contest prose — a story, decoys, one paragr
 | 03 | [Graph Theory Intermediate Part 3](Topic%2003%20-%20Graph%20Theory%20Intermediate%20-%20Part%203%20%28Topological%20Sort%29.md) | Kahn's algorithm, cycle extraction, lexicographic order, DP on a DAG, uniqueness | 19 | 773 | 28 min |
 | 04 | [Graph Theory Intermediate Part 4](Topic%2004%20-%20Graph%20Theory%20Intermediate%20-%20Part%204%20%28Shortest%20Paths%20with%20Non-Negative%20Weights%29.md) | Dijkstra and its proof, lazy deletion, path reconstruction, state layers, grids, required edges, time windows | 19 | 896 | 37 min |
 | 05 | [Graph Theory Intermediate Part 5](Topic%2005%20-%20Graph%20Theory%20Intermediate%20-%20Part%205%20%28Minimum%20Spanning%20Trees%29.md) | Kruskal, Prim, cut and cycle properties, MST uniqueness, bottleneck paths, one free edge, dense Prim | 20 | 1,018 | 43 min |
+| 06 | [Data Structures Intermediate Part 1](Topic%2006%20-%20Data%20Structures%20Intermediate%20-%20Part%201%20%28Operations%20on%20Sorted%20Set%20and%20Sorted%20Sets%20with%20Custom%20Comparators%29.md) | Sorted sets and multisets, predecessor/successor, custom comparators, interval maps, dynamic minimum gap | 16 | 850 | 30 min |
+| 07 | [Data Structures Intermediate Part 2](Topic%2007%20-%20Data%20Structures%20Intermediate%20-%20Part%202%20%28Stacks%29.md) | Bracket matching, monotonic stacks, next greater, largest rectangle, trapped water, postfix evaluation | 19 | 750 | 29 min |
+| 08 | [Data Structures Intermediate Part 3](Topic%2008%20-%20Data%20Structures%20Intermediate%20-%20Part%203%20%28Sliding%20Window%29.md) | Fixed and variable windows, distinct counts, at-most/exactly-K counting, monotonic deque, event windows | 17 | 680 | 25 min |
+| 09 | [Data Structures Intermediate Part 4](Topic%2009%20-%20Data%20Structures%20Intermediate%20-%20Part%204%20%28Point%20Update%20Range%20Sum%29.md) | Fenwick trees, segment trees, coordinate compression, inversion counting, order statistics, range products | 16 | 851 | 28 min |
 
-**Totals:** 5 topics · 97 sections · 4,392 lines · 35,578 words · 52 `cpp` blocks · **25 complete programs compiled and run against the output shown** · 25 collapsible solutions · 25 unsolved problems.
+**Totals:** 9 topics · 165 sections · 7,523 lines · 59,108 words · 101 `cpp` blocks · **45 complete programs compiled and run against the output shown** · 45 collapsible solutions · 45 unsolved problems.
 
-Part 2 alone adds 2 topics · 39 sections · 1,914 lines · 16,758 words · 18 `cpp` blocks · 10 complete programs · 10 solved problems · 10 unsolved problems.
+Part 3 alone adds 4 topics · 68 sections · 3,131 lines · 23,530 words · 49 `cpp` blocks · 20 complete programs · 20 solved problems · 20 unsolved problems.
 
 ---
 
-## What Part 2 adds
+## What Part 3 adds
 
-### Topic 04 — Shortest paths with non-negative weights
+### Topic 06 — Sorted sets and custom comparators
 
-BFS minimizes edges; Dijkstra minimizes a sum. The topic proves the greedy invariant, shows the exact step where a negative edge breaks it, and then spends the rest of its length on the variants that contests actually ask for:
+A sorted array is optimal until it changes. Topic 06 replaces it with `set`, `multiset`, and `map`, then spends its length on the details that actually break solutions:
 
-- **Lazy deletion** with a binary heap, without decrease-key.
-- **Parent arrays** for path reconstruction.
-- **Layered state graphs**: one coupon, two coupons, fuel, bounded edge counts.
-- **Grids**, where edges are generated on demand.
-- **Required edges**, solved with two Dijkstras and both orientations.
-- **Time-dependent roads**, where waiting turns `d + w` into `max(d, r) + w`.
+- **`lower_bound` and `upper_bound`** for predecessor, successor, and nearest-neighbour queries.
+- **Duplicates**: `multiset.erase(value)` removes every copy; erase an iterator to remove one.
+- **Strict weak ordering**: custom comparators for structs, descending order, and tie-breaking.
+- **Updates by erase and reinsert**, because keys in a set are const.
+- **Interval maps**: merging overlapping or touching segments and maintaining the total covered length.
+- **A set plus a multiset** for the minimum gap under insertions and deletions.
 
-The five solved problems are a freight route, a courier's coupon, a weighted maze, a mandatory bridge, and a night convoy. The five unsolved problems are a shortest cycle, a fuel tank, two coupons, a second-best walk, and a bounded-edge path.
+The five solved problems are a nearest-tower query, a terminal occupancy sweep, a priority ticket desk, a painted-fence union, and a dynamic minimum gap. The five unsolved problems are a dynamic median, a calendar overlap audit, a duplicate threshold, a k-th bid, and a rank board.
 
-### Topic 05 — Minimum spanning trees
+### Topic 07 — Stacks
 
-The two algorithms are short; the surrounding theory is what makes them useful:
+The stack is the simplest container and the most reusable pattern in the topic:
 
-- The **cut property** and the **cycle property**, with exchange proofs.
-- **Kruskal** with DSU, $O(m \log m)$.
-- **Prim** with a heap and with an array, including the dense $O(n^2)$ version for implicit complete graphs.
-- **Uniqueness**: the equal-weight group criterion, not the "all weights distinct" shortcut.
-- **Bottleneck paths**: the minimax path is the heaviest edge on the MST path.
-- **One free edge**: the saving is exactly the heaviest MST edge.
-- **Dense Prim** on a set of points with Manhattan distances, without storing $O(n^2)$ edges.
+- **Bracket matching** with exact type checks and a final empty-stack test.
+- **Monotonic stacks** for next greater, previous smaller, and stock span.
+- **Largest rectangle in a histogram**, with sentinels and the `right - left - 1` width.
+- **Trapped rain water**, adding one basin at a time when a taller bar closes it.
+- **Postfix evaluation**, including operand order for subtraction and division.
+- **Queue from two stacks**, minimum stack, adjacent-duplicate removal, and iterative DFS.
 
-The five solved problems are a village grid, a unique-network test, a bottleneck route, a free bridge, and a tower network. The five unsolved problems are a second-best MST, a power grid with existing lines, a maximum-profit tree, a mandatory road, and a three-terminal Steiner tree.
+The five solved problems are a balanced ledger, a next-taller-tower query, a largest poster, a rain catcher, and a postfix machine. The five unsolved problems are a stock span, a sum of subarray minima, a bracket repair, a two-stack queue, and an adjacent purge.
+
+### Topic 08 — Sliding window
+
+A window turns an $O(n^2)$ scan into an $O(n)$ scan by never moving the left pointer backward:
+
+- **Fixed windows** with prefix sums, including negative values.
+- **Variable windows** with at most $K$ zeros or at most $K$ distinct values.
+- **Counting**: the number of valid subarrays ending at `r` is `r - l + 1`.
+- **Exactly $K$** as `atMost(K) - atMost(K-1)`.
+- **Monotonic deques** for the sliding maximum and minimum.
+- **Two pointers over sorted event times** for the busiest interval of length $T$.
+
+The five solved problems are a delivery window, a longest fresh streak, a distinct route, a price watch, and a busiest interval. The five unsolved problems are a shortest cover, an at-most-K count, an exactly-K count, a temperature band, and a circular window.
+
+### Topic 09 — Point update, range sum
+
+Static prefix sums answer queries in $O(1)$ and die on the first update. Topic 09 builds the two structures that survive:
+
+- **Fenwick trees**: `lowbit`, point add, prefix sum, and range sum in $O(\log n)$.
+- **Coordinate compression** before a tree over values.
+- **Inversion counting** as a left-to-right Fenwick scan.
+- **Order statistics**: the k-th smallest value via Fenwick binary lifting.
+- **Segment trees**: point assignment, range sum, range product, and the choice between iterative and recursive forms.
+- **Fenwick versus segment tree**, including why minima and products without inverses need the tree.
+
+The five solved problems are a bank ledger, an inversion census, a dynamic rank, an archive, and a product vault. The five unsolved problems are a dynamic median, a doubled inversion test, a 2D ledger, an alternating ledger, and a range k-th query.
 
 ---
 
@@ -63,10 +92,9 @@ The five solved problems are a village grid, a unique-network test, a bottleneck
 
 | Part | Topics | Material |
 |---|---|---|
-| 3 | 06–09 | Data Structures Intermediate: sorted sets and custom comparators, stacks, sliding window, point-update/range-sum |
 | 4 | 10–11 | Level 4 Solved Set (20 detailed problems), Level 4 Unsolved Set (50 problems) |
 
-The chapter README will be rewritten at the end of Part 4 with the full table of contents, dependency graph, study plans, and final statistics for all eleven topics.
+Part 4 closes the chapter with problems that combine the graph material from Topics 01–05 with the ordered structures from Topics 06–09. The chapter README will then be rewritten with the final table of contents, dependency graph, study plans, and statistics for all eleven topics.
 
 ---
 
@@ -79,12 +107,16 @@ The chapter README will be rewritten at the end of Part 4 with the full table of
 - For Topic 03's DP section: the idea that a topological order is a valid evaluation order.
 - For Topic 04: the relaxation pattern from DP, and comfort with `long long` distances.
 - For Topic 05: DSU from Topic 02, and the greedy exchange argument.
+- For Topic 06: sorting, binary search, pairs, and iterators.
+- For Topic 07: arrays, vectors, and index-based loops.
+- For Topic 08: prefix sums, frequency arrays, and the two-pointer idea.
+- For Topic 09: binary representation, coordinate compression, and the prefix-sum pattern.
 
-If BFS is not yet automatic, read Topic 01 before anything else in this chapter. Topics 04 and 05 both assume that you can write a queue-based search and a DSU without thinking.
+If BFS is not yet automatic, read Topic 01 before anything else in this chapter. Topics 04 and 05 both assume that you can write a queue-based search and a DSU without thinking. Topics 06–09 assume that `sort`, `lower_bound`, and a frequency array are already familiar tools.
 
 ---
 
-## What you will be able to do after Part 2
+## What you will be able to do after Part 3
 
 - [ ] Prove that BFS assigns shortest distances, and explain why DFS does not.
 - [ ] Reconstruct one shortest path with a parent array and print it in the correct order.
@@ -110,6 +142,22 @@ If BFS is not yet automatic, read Topic 01 before anything else in this chapter.
 - [ ] Answer a minimax path query with Kruskal or with the MST path maximum.
 - [ ] Compute the effect of one free edge from the heaviest MST edge.
 - [ ] Run dense Prim on an implicit complete graph in $O(n^2)$ time and $O(n)$ memory.
+- [ ] Use `lower_bound`, `upper_bound`, and iterator stepping for predecessor and successor queries.
+- [ ] Remove one duplicate from a `multiset` without deleting every copy.
+- [ ] Write a strict weak comparator for a struct with a tie-breaker.
+- [ ] Maintain disjoint intervals and their total covered length in a `map`.
+- [ ] Track the minimum gap in a changing set with a `set` plus a `multiset`.
+- [ ] Match nested brackets with an explicit stack.
+- [ ] Find the next greater element and the largest histogram rectangle in $O(n)$.
+- [ ] Trap rain water with a monotonic stack and evaluate a postfix expression.
+- [ ] Maintain a fixed or variable window with an add/remove invariant.
+- [ ] Count subarrays with at most $K$ or exactly $K$ distinct values.
+- [ ] Keep a sliding maximum with a monotonic deque.
+- [ ] Implement a Fenwick tree for point add and range sum.
+- [ ] Count inversions with coordinate compression and a Fenwick tree.
+- [ ] Find the k-th smallest value with Fenwick binary lifting.
+- [ ] Use a segment tree for point assignment, range sum, and range product.
+- [ ] Choose between a Fenwick tree and a segment tree from the aggregate and the update type.
 
 ---
 
@@ -120,26 +168,32 @@ If BFS is not yet automatic, read Topic 01 before anything else in this chapter.
  ├─→ 02 DSU ──────────────────────────→ 05 MST / Kruskal
  ├─→ 03 Topological sort
  │        └─→ 04 Dijkstra / weights ──→ 05 MST / Prim, bottleneck
- └────────────────────────────────────→ 06–09 data structures
-                                              └─→ 10–11 Level 4 sets
+ └────────────────────────────────────→ 06 sorted sets
+                                              ├─→ 07 stacks
+                                              ├─→ 08 sliding window
+                                              └─→ 09 Fenwick / segment tree
+                                                       └─→ 10–11 Level 4 sets
 ```
 
-Topic 01 is the only prerequisite for everything else in the chapter. Topic 02 and Topic 03 are independent of each other, but both feed later material: DSU is the engine of Kruskal, and topological order appears in every dependency or scheduling problem. Topic 04 is the bridge from unweighted to weighted graphs, and Topic 05 reuses both DSU (Kruskal) and the priority queue (Prim).
+Topic 01 is the only prerequisite for everything else in the graph section. Topic 02 and Topic 03 are independent of each other, but both feed later material: DSU is the engine of Kruskal, and topological order appears in every dependency or scheduling problem. Topic 04 is the bridge from unweighted to weighted graphs, and Topic 05 reuses both DSU (Kruskal) and the priority queue (Prim).
+
+The data-structure topics are deliberately more independent. Topic 06 supplies the ordered-set operations that Topic 09 uses for compression and order statistics. Topic 07 supplies the monotonic discipline that Topic 08 extends to a deque. Topic 09 supplies the range-query tools that the Level 4 sets combine with the graph algorithms.
 
 ---
 
 ## How the chapter is verified
 
-- Every complete program in the five topics was compiled with `g++ -std=c++11 -O2` and run against the input shown.
+- Every complete program in the nine topics was compiled with `g++ -std=c++11 -O2` and run against the input shown.
 - Every output block is the actual stdout of that run, not a hand-computed guess.
 - The five solved problems per topic use original contest-style statements with constraints, decoys, and no technique hints in the statement.
 - Each solution includes **Why this approach**, the full program, the verified input/output, the complexity, and **The trap** — the mistake that produces a plausible wrong answer.
 - All LaTeX was checked for doubled backslashes, and every topic was checked for balanced math delimiters.
-- The two new topics add 10 complete programs, all verified; the chapter total is 25.
+- Part 3 adds 20 complete programs, all verified; the chapter total is 45.
+- The five unsolved problems per topic are listed with constraints and an intended shape, without full solutions.
 
 ---
 
-## Study plan for Parts 1–2
+## Study plan for Parts 1–3
 
 | Day | Reading | Practice |
 |---|---|---|
@@ -153,16 +207,24 @@ Topic 01 is the only prerequisite for everything else in the chapter. Topic 02 a
 | 8 | Topic 04, §§7–15 | Grid, mandatory bridge, night convoy; attempt the five unsolved |
 | 9 | Topic 05, §§1–8 | Kruskal and Prim from memory; the uniqueness test |
 | 10 | Topic 05, §§9–16 | Bottleneck, free bridge, dense Prim; attempt the five unsolved |
-| 11 | Review | Re-solve every problem you got wrong; write both pitfall tables from memory |
+| 11 | Topic 06, §§1–8 | Write nearest-neighbour and interval-map code; solve the tower and fence problems |
+| 12 | Topic 06, §§9–12 | Priority updates, minimum gap; attempt the five unsolved |
+| 13 | Topic 07, §§1–8 | Bracket matching and monotonic stack from memory; largest rectangle |
+| 14 | Topic 07, §§9–15 | Rain water and postfix evaluation; attempt the five unsolved |
+| 15 | Topic 08, §§1–8 | Fixed and variable windows; distinct route and fresh streak |
+| 16 | Topic 08, §§9–13 | Sliding maximum, event windows; attempt the five unsolved |
+| 17 | Topic 09, §§1–6 | Fenwick tree from memory; inversion counting; k-th smallest |
+| 18 | Topic 09, §§7–12 | Segment tree, range product; attempt the five unsolved |
+| 19 | Review | Re-solve every problem you got wrong; write the pitfall tables from memory |
 
-If you only have one day, read the **Key Takeaways** and **Common Mistakes & Pitfalls** sections of all five topics, then solve one problem from each. The tables are the compressed form of the material.
+If you only have one day, read the **Key Takeaways** and **Common Mistakes & Pitfalls** sections of all nine topics, then solve one problem from each. The tables are the compressed form of the material.
 
 ---
 
 ## Next
 
-Part 3 moves from graphs to data structures: sorted sets with custom comparators, stacks, sliding windows, and point-update/range-sum queries. The DSU and priority queue from Parts 1–2 are already ordered containers in disguise; Part 3 makes the ordering explicit and adds the two structures that carry most range problems — the Fenwick tree and its relatives.
+Part 4 closes the chapter with the Level 4 problem sets: twenty detailed solved problems that combine graphs with ordered structures, and fifty unsolved problems with constraints and intended shapes. The nine topics here are the toolkit; Part 4 is the practice of recognising which tool a statement is asking for.
 
-Until then, the five topics here cover the graph material that appears most often in Div. 2 C–E: BFS and state search, DSU, topological order, Dijkstra, and MST.
+Until then, these nine topics cover the material that appears most often in Div. 2 C–E and Div. 1 A–B: BFS and state search, DSU, topological order, Dijkstra, MST, ordered sets, stacks, sliding windows, Fenwick trees, and segment trees.
 
 [Back to the book](../README.md) · [Open MDCP](../MDCP/README.md)

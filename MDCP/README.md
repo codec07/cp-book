@@ -95,8 +95,8 @@ It writes both `data/manifest.json` (for `fetch`) and `data/manifest.js` (for
 `file://` browsing of the UI).
 
 Chapter order is defined once at the top of `build_manifest.py` in
-`CHAPTER_ORDER`; folders not listed there are appended alphabetically, so
-Chapter 5 will be picked up automatically as soon as `CP Level 4/` exists.
+`CHAPTER_ORDER`; folders not listed there are appended alphabetically. The
+current list includes Chapters 1–5, so `CP Level 4/` is already in book order.
 
 ---
 
@@ -165,8 +165,8 @@ To point the reader at a different content root, change `MDCP.contentRoot` in
 
 ## Adding a chapter
 
-1. Create a folder next to the existing chapters, e.g. `CP Level 4/`.
-2. Add `README.md` whose first heading is `# Chapter 5 — CP Level 4`.
+1. Create a folder next to the existing chapters, e.g. `CP Level 5/`.
+2. Add `README.md` whose first heading is `# Chapter 6 — CP Level 5`.
 3. Add files named `Topic 01 - ….md`, `Topic 02 - ….md`, … (zero-padded).
 4. Run `python MDCP/tools/build_manifest.py`.
 5. Commit the new folder and the rebuilt `data/manifest.json` / `data/manifest.js`, then push.
