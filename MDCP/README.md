@@ -169,10 +169,26 @@ To point the reader at a different content root, change `MDCP.contentRoot` in
 2. Add `README.md` whose first heading is `# Chapter 5 — CP Level 4`.
 3. Add files named `Topic 01 - ….md`, `Topic 02 - ….md`, … (zero-padded).
 4. Run `python MDCP/tools/build_manifest.py`.
-5. Reload the Index — the new tree is there.
+5. Commit the new folder and the rebuilt `data/manifest.json` / `data/manifest.js`, then push.
+6. Reload the Index — the new tree is there, and Netlify redeploys from `main`.
 
 No HTML edit is needed: the home page, the tree, and the previous/next chain all
 come from the manifest.
+
+---
+
+## Live site and deployment
+
+The browser edition is live at [mdcp-book.netlify.app](https://mdcp-book.netlify.app/). Netlify redirects the bare domain to `/mdcp/`, which is where it serves the app.
+
+Deployment is automatic:
+
+- The Netlify site is connected to the `codec07/cp-book` repository and deploys the `main` branch.
+- Every push triggers a new deploy. No build command is needed: the manifest is generated locally and committed with the chapter.
+- `netlify.toml` at the repository root sets `publish = "."`, because the reader fetches the chapter `.md` files from the repository root.
+- `/MDCP/data/*` is served with `Cache-Control: no-cache`, so a new manifest is picked up on the next page load instead of being cached.
+
+If you deploy elsewhere, publish the repository root, not `MDCP/` alone; otherwise the app loads but every topic fetch returns 404.
 
 ---
 

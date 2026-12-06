@@ -12,7 +12,8 @@ This is not a syntax reference and it is not a problem archive. It is a **book y
 
 - **Source & setup:** [MDCP/README.md](MDCP/README.md)
 - **Run it locally:** `python -m http.server 8000` at the repository root, then open `http://localhost:8000/MDCP/`
-- **Official URL:** 🚧 under active development — the hosted site will be live soon.
+- **Official URL:** [mdcp-book.netlify.app](https://mdcp-book.netlify.app/)
+- **Deploys:** Netlify watches `main`; every push rebuilds the site automatically.
 
 ---
 
