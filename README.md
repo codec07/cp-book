@@ -51,7 +51,7 @@ Every topic file follows the same contract:
 | 2 | [CP Level 1](CP%20Level%201/README.md) | `CP Level 1/` | 11 | **Complete** |
 | 3 | [CP Level 2](CP%20Level%202/README.md) | `CP Level 2/` | 9 | **Complete** |
 | 4 | [CP Level 3](CP%20Level%203/README.md) | `CP Level 3/` | 11 | **Complete** |
-| 5 | CP Level 4 | `CP Level 4/` | 11 | In progress (3/11) |
+| 5 | [CP Level 4](CP%20Level%204/README.md) | `CP Level 4/` | 11 | In progress (5/11) |
 | 6 | CP Level 5 | `CP Level 5/` | 10 | Planned |
 | 7 | CP Level 6 | `CP Level 6/` | 11 | Planned |
 | 8 | CP Level 7 | `CP Level 7/` | 10 | Planned |
@@ -147,7 +147,7 @@ g++ -std=c++17 -g -fsanitize=address,undefined -D_GLIBCXX_DEBUG -o sol sol.cpp
 - [x] Chapter 2 — CP Level 1 (11/11 topics, ~7,370 lines, 140 code blocks)
 - [x] Chapter 3 - CP Level 2 (9/9 topics, ~7,330 lines, 110 code blocks, 70 verified programs)
 - [x] Chapter 4 - CP Level 3 (11/11 topics, ~8,310 lines, 115 code blocks, 65 verified programs, 65 solved + 98 unsolved problems)
-- [ ] Chapter 5 - CP Level 4 (3/11 topics — Part 1 complete)
+- [ ] Chapter 5 - CP Level 4 (5/11 topics - Parts 1-2 complete)
 - [ ] Chapter 6 — CP Level 5
 - [ ] Chapter 7 — CP Level 6
 - [ ] Chapter 8 — CP Level 7

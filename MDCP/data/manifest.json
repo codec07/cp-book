@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-05T00:52:29Z",
+  "generatedAt": "2026-12-06T02:14:02Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
     "chapters": 5,
-    "topics": 49,
-    "pages": 54,
-    "words": 292165,
-    "minutes": 1391,
-    "hours": 23.2,
-    "sections": 989,
-    "codeBlocks": 909,
-    "programs": 392,
-    "solutions": 123
+    "topics": 51,
+    "pages": 56,
+    "words": 309662,
+    "minutes": 1475,
+    "hours": 24.6,
+    "sections": 1029,
+    "codeBlocks": 927,
+    "programs": 402,
+    "solutions": 133
   },
   "chapters": [
     {
@@ -760,19 +760,45 @@
           "codeBlocks": 10,
           "programs": 5,
           "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 04 - Graph Theory Intermediate - Part 4 (Shortest Paths with Non-Negative Weights).md",
+          "number": 4,
+          "label": "Graph Theory Intermediate - Part 4 (Shortest Paths with Non-Negative Weights)",
+          "title": "Topic 04 — Graph Theory Intermediate Part 4: Shortest Paths with Non-Negative Weights",
+          "kind": "topic",
+          "words": 7751,
+          "minutes": 37,
+          "sections": 19,
+          "codeBlocks": 9,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 4/Topic 05 - Graph Theory Intermediate - Part 5 (Minimum Spanning Trees).md",
+          "number": 5,
+          "label": "Graph Theory Intermediate - Part 5 (Minimum Spanning Trees)",
+          "title": "Topic 05 — Graph Theory Intermediate Part 5: Minimum Spanning Trees",
+          "kind": "topic",
+          "words": 8946,
+          "minutes": 43,
+          "sections": 20,
+          "codeBlocks": 9,
+          "programs": 5,
+          "solutions": 5
         }
       ],
-      "words": 19965,
-      "minutes": 95,
+      "words": 37462,
+      "minutes": 179,
       "overview": {
         "path": "CP Level 4/README.md",
         "number": 0,
         "label": "Chapter overview",
         "title": "Chapter 5 - CP Level 4",
         "kind": "chapter",
-        "words": 1145,
-        "minutes": 5,
-        "sections": 8,
+        "words": 1945,
+        "minutes": 9,
+        "sections": 9,
         "codeBlocks": 0,
         "programs": 0,
         "solutions": 0
@@ -1434,8 +1460,8 @@
       "chapter": "CP Level 4",
       "chapterIndex": 5,
       "accent": "#f472b6",
-      "minutes": 5,
-      "words": 1145,
+      "minutes": 9,
+      "words": 1945,
       "order": 50
     },
     {
@@ -1476,6 +1502,32 @@
       "minutes": 28,
       "words": 5809,
       "order": 53
+    },
+    {
+      "path": "CP Level 4/Topic 04 - Graph Theory Intermediate - Part 4 (Shortest Paths with Non-Negative Weights).md",
+      "title": "Topic 04 — Graph Theory Intermediate Part 4: Shortest Paths with Non-Negative Weights",
+      "label": "Graph Theory Intermediate - Part 4 (Shortest Paths with Non-Negative Weights)",
+      "kind": "topic",
+      "number": 4,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 37,
+      "words": 7751,
+      "order": 54
+    },
+    {
+      "path": "CP Level 4/Topic 05 - Graph Theory Intermediate - Part 5 (Minimum Spanning Trees).md",
+      "title": "Topic 05 — Graph Theory Intermediate Part 5: Minimum Spanning Trees",
+      "label": "Graph Theory Intermediate - Part 5 (Minimum Spanning Trees)",
+      "kind": "topic",
+      "number": 5,
+      "chapter": "CP Level 4",
+      "chapterIndex": 5,
+      "accent": "#f472b6",
+      "minutes": 43,
+      "words": 8946,
+      "order": 55
     }
   ]
 }
