@@ -1,5 +1,5 @@
 window.MDCP_MANIFEST = {
-  "generatedAt": "2026-12-06T02:14:02Z",
+  "generatedAt": "2026-12-06T02:16:24Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",

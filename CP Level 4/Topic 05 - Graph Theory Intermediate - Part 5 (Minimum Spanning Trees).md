@@ -317,6 +317,7 @@ The first trap is an `int` total. With $2 \cdot 10^{5}$ roads of cost $10^{9}$, 
 The third trap is a DSU that is 1-indexed in the array but 0-indexed in the input, or a `find` without path compression that becomes quadratic on a long chain. The fourth is sorting only by weight and assuming ties cannot matter; for the cost they do not, but for a specified tree they do. Finally, a self-loop must be skipped by the component test; it will never be added, but it should not crash the code.
 
 </details>
+
 ---
 
 ## 7. When is the MST unique?
@@ -786,6 +787,7 @@ The first trap is to subtract the **cheapest** MST edge instead of the heaviest.
 The third trap is to require the free bridge to be an existing road. The statement says "between any two villages", so it can be a new connection; if the statement says "one existing road is free", the answer changes to a path-maximum problem. The fourth is the case $n=1$: the MST is empty, `heaviest` is $0$, and the answer is $0$; the code handles it without a special case, but a check that assumes at least one edge would not.
 
 </details>
+
 ---
 
 ## 13. Dense and implicit graphs

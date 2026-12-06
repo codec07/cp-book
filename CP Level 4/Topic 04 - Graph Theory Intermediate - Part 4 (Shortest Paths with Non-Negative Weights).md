@@ -381,6 +381,7 @@ The most common mistake is to apply the coupon to every edge. If the relaxation 
 The second trap is to return `dist[t][0]` only. The optimal trip may use the coupon, so the answer is the minimum of both layers. The third is to use the coupon on a road that is not on the chosen path — the state graph prevents this automatically, because the zero-cost transition is only taken when the edge is traversed. Finally, if `s == t`, the answer is $0$; the initialization already handles it, but a special case that assumes at least one road can fail.
 
 </details>
+
 ---
 
 ## 7. Dijkstra on grids
@@ -755,6 +756,7 @@ Using `d + w` instead of `max(d, r) + w`. On inputs where every road opens at ti
 The third trap is applying Dijkstra to a non-FIFO schedule. If the road had a closing time and waiting were forbidden, the earliest arrival would not dominate later arrivals, and the algorithm would need a richer state. Read the schedule carefully before reusing this template. Finally, the roads are two-way here; for a one-way schedule, add only one direction, and check whether the release time is direction-specific.
 
 </details>
+
 ---
 
 ## 13. Where Dijkstra stops
