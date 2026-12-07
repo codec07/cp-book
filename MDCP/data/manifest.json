@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-07T04:55:05Z",
+  "generatedAt": "2026-12-07T05:14:54Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
     "chapters": 6,
-    "topics": 61,
-    "pages": 67,
-    "words": 373901,
-    "minutes": 1781,
-    "hours": 29.7,
-    "sections": 1215,
-    "codeBlocks": 1040,
-    "programs": 462,
-    "solutions": 194
+    "topics": 65,
+    "pages": 71,
+    "words": 388700,
+    "minutes": 1851,
+    "hours": 30.9,
+    "sections": 1284,
+    "codeBlocks": 1083,
+    "programs": 482,
+    "solutions": 214
   },
   "chapters": [
     {
@@ -941,18 +941,70 @@
           "codeBlocks": 11,
           "programs": 5,
           "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 05 - Optimising Unimodal Functions.md",
+          "number": 5,
+          "label": "Optimising Unimodal Functions",
+          "title": "Topic 05 — Optimising Unimodal Functions",
+          "kind": "topic",
+          "words": 3495,
+          "minutes": 17,
+          "sections": 16,
+          "codeBlocks": 8,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 06 - Hashing.md",
+          "number": 6,
+          "label": "Hashing",
+          "title": "Topic 06 — Hashing",
+          "kind": "topic",
+          "words": 3777,
+          "minutes": 18,
+          "sections": 18,
+          "codeBlocks": 13,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 07 - Hashmaps.md",
+          "number": 7,
+          "label": "Hashmaps",
+          "title": "Topic 07 — Hashmaps",
+          "kind": "topic",
+          "words": 3139,
+          "minutes": 15,
+          "sections": 17,
+          "codeBlocks": 12,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 08 - Meet in the Middle.md",
+          "number": 8,
+          "label": "Meet in the Middle",
+          "title": "Topic 08 — Meet in the Middle",
+          "kind": "topic",
+          "words": 3649,
+          "minutes": 17,
+          "sections": 18,
+          "codeBlocks": 10,
+          "programs": 5,
+          "solutions": 5
         }
       ],
-      "words": 24317,
-      "minutes": 116,
+      "words": 39116,
+      "minutes": 186,
       "overview": {
         "path": "CP Level 5/README.md",
         "number": 0,
         "label": "Chapter overview",
         "title": "Chapter 6 - CP Level 5",
         "kind": "chapter",
-        "words": 1415,
-        "minutes": 7,
+        "words": 2154,
+        "minutes": 10,
         "sections": 7,
         "codeBlocks": 0,
         "programs": 0,
@@ -1770,8 +1822,8 @@
       "chapter": "CP Level 5",
       "chapterIndex": 6,
       "accent": "#34d399",
-      "minutes": 7,
-      "words": 1415,
+      "minutes": 10,
+      "words": 2154,
       "order": 62
     },
     {
@@ -1825,6 +1877,58 @@
       "minutes": 29,
       "words": 6092,
       "order": 66
+    },
+    {
+      "path": "CP Level 5/Topic 05 - Optimising Unimodal Functions.md",
+      "title": "Topic 05 — Optimising Unimodal Functions",
+      "label": "Optimising Unimodal Functions",
+      "kind": "topic",
+      "number": 5,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 17,
+      "words": 3495,
+      "order": 67
+    },
+    {
+      "path": "CP Level 5/Topic 06 - Hashing.md",
+      "title": "Topic 06 — Hashing",
+      "label": "Hashing",
+      "kind": "topic",
+      "number": 6,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 18,
+      "words": 3777,
+      "order": 68
+    },
+    {
+      "path": "CP Level 5/Topic 07 - Hashmaps.md",
+      "title": "Topic 07 — Hashmaps",
+      "label": "Hashmaps",
+      "kind": "topic",
+      "number": 7,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 15,
+      "words": 3139,
+      "order": 69
+    },
+    {
+      "path": "CP Level 5/Topic 08 - Meet in the Middle.md",
+      "title": "Topic 08 — Meet in the Middle",
+      "label": "Meet in the Middle",
+      "kind": "topic",
+      "number": 8,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 17,
+      "words": 3649,
+      "order": 70
     }
   ]
 }
