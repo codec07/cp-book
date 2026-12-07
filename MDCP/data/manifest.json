@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-06T10:48:10Z",
+  "generatedAt": "2026-12-07T04:55:05Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
-    "chapters": 5,
-    "topics": 57,
-    "pages": 62,
-    "words": 349584,
-    "minutes": 1665,
-    "hours": 27.8,
-    "sections": 1138,
-    "codeBlocks": 996,
-    "programs": 442,
-    "solutions": 173
+    "chapters": 6,
+    "topics": 61,
+    "pages": 67,
+    "words": 373901,
+    "minutes": 1781,
+    "hours": 29.7,
+    "sections": 1215,
+    "codeBlocks": 1040,
+    "programs": 462,
+    "solutions": 194
   },
   "chapters": [
     {
@@ -881,6 +881,83 @@
         "programs": 0,
         "solutions": 0
       }
+    },
+    {
+      "id": "ch6",
+      "index": 6,
+      "folder": "CP Level 5",
+      "title": "CP Level 5",
+      "heading": "Chapter 6 - CP Level 5",
+      "accent": "#34d399",
+      "topics": [
+        {
+          "path": "CP Level 5/Topic 01 - Basic Trees - Part 1 (DP on Trees - Introduction).md",
+          "number": 1,
+          "label": "Basic Trees - Part 1 (DP on Trees - Introduction)",
+          "title": "Topic 01 — Basic Trees Part 1: DP on Trees",
+          "kind": "topic",
+          "words": 5487,
+          "minutes": 26,
+          "sections": 17,
+          "codeBlocks": 12,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 02 - Basic Trees - Part 2 (DP on Trees - Solving for all Roots).md",
+          "number": 2,
+          "label": "Basic Trees - Part 2 (DP on Trees - Solving for all Roots)",
+          "title": "Topic 02 — Basic Trees Part 2: DP for Every Root",
+          "kind": "topic",
+          "words": 5458,
+          "minutes": 26,
+          "sections": 17,
+          "codeBlocks": 8,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 03 - Basic Trees - Part 3 (Euler Tour Technique).md",
+          "number": 3,
+          "label": "Basic Trees - Part 3 (Euler Tour Technique)",
+          "title": "Topic 03 — Basic Trees Part 3: The Euler Tour Technique",
+          "kind": "topic",
+          "words": 5865,
+          "minutes": 28,
+          "sections": 18,
+          "codeBlocks": 13,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 04 - Basic Trees - Part 4 (LCA with Euler Tour).md",
+          "number": 4,
+          "label": "Basic Trees - Part 4 (LCA with Euler Tour)",
+          "title": "Topic 04 — Basic Trees Part 4: LCA with the Euler Tour",
+          "kind": "topic",
+          "words": 6092,
+          "minutes": 29,
+          "sections": 18,
+          "codeBlocks": 11,
+          "programs": 5,
+          "solutions": 5
+        }
+      ],
+      "words": 24317,
+      "minutes": 116,
+      "overview": {
+        "path": "CP Level 5/README.md",
+        "number": 0,
+        "label": "Chapter overview",
+        "title": "Chapter 6 - CP Level 5",
+        "kind": "chapter",
+        "words": 1415,
+        "minutes": 7,
+        "sections": 7,
+        "codeBlocks": 0,
+        "programs": 0,
+        "solutions": 1
+      }
     }
   ],
   "flat": [
@@ -1684,6 +1761,70 @@
       "minutes": 22,
       "words": 4702,
       "order": 61
+    },
+    {
+      "path": "CP Level 5/README.md",
+      "title": "Chapter 6 - CP Level 5",
+      "label": "Chapter overview",
+      "kind": "chapter",
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 7,
+      "words": 1415,
+      "order": 62
+    },
+    {
+      "path": "CP Level 5/Topic 01 - Basic Trees - Part 1 (DP on Trees - Introduction).md",
+      "title": "Topic 01 — Basic Trees Part 1: DP on Trees",
+      "label": "Basic Trees - Part 1 (DP on Trees - Introduction)",
+      "kind": "topic",
+      "number": 1,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 26,
+      "words": 5487,
+      "order": 63
+    },
+    {
+      "path": "CP Level 5/Topic 02 - Basic Trees - Part 2 (DP on Trees - Solving for all Roots).md",
+      "title": "Topic 02 — Basic Trees Part 2: DP for Every Root",
+      "label": "Basic Trees - Part 2 (DP on Trees - Solving for all Roots)",
+      "kind": "topic",
+      "number": 2,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 26,
+      "words": 5458,
+      "order": 64
+    },
+    {
+      "path": "CP Level 5/Topic 03 - Basic Trees - Part 3 (Euler Tour Technique).md",
+      "title": "Topic 03 — Basic Trees Part 3: The Euler Tour Technique",
+      "label": "Basic Trees - Part 3 (Euler Tour Technique)",
+      "kind": "topic",
+      "number": 3,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 28,
+      "words": 5865,
+      "order": 65
+    },
+    {
+      "path": "CP Level 5/Topic 04 - Basic Trees - Part 4 (LCA with Euler Tour).md",
+      "title": "Topic 04 — Basic Trees Part 4: LCA with the Euler Tour",
+      "label": "Basic Trees - Part 4 (LCA with Euler Tour)",
+      "kind": "topic",
+      "number": 4,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 29,
+      "words": 6092,
+      "order": 66
     }
   ]
 }

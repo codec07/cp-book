@@ -52,7 +52,7 @@ Every topic file follows the same contract:
 | 3 | [CP Level 2](CP%20Level%202/README.md) | `CP Level 2/` | 9 | **Complete** |
 | 4 | [CP Level 3](CP%20Level%203/README.md) | `CP Level 3/` | 11 | **Complete** |
 | 5 | [CP Level 4](CP%20Level%204/README.md) | `CP Level 4/` | 11 | **Complete** |
-| 6 | CP Level 5 | `CP Level 5/` | 10 | Planned |
+| 6 | [CP Level 5](CP%20Level%205/README.md) | `CP Level 5/` | 10 | **In progress — 4/10** |
 | 7 | CP Level 6 | `CP Level 6/` | 11 | Planned |
 | 8 | CP Level 7 | `CP Level 7/` | 10 | Planned |
 | 9 | CP Level 8 | `CP Level 8/` | 11 | Planned |
@@ -89,7 +89,7 @@ Competitive Programming using C++ Complete Book/
 │   ├── Topic 01 - ....md
 │   ├── ...
 │   └── Topic 15 - ....md
-└── CP Level 1/ … CP Level 4/     ← Chapters 2–5
+└── CP Level 1/ … CP Level 5/     ← Chapters 2–6
 ```
 
 ### Naming conventions
@@ -148,7 +148,7 @@ g++ -std=c++17 -g -fsanitize=address,undefined -D_GLIBCXX_DEBUG -o sol sol.cpp
 - [x] Chapter 3 - CP Level 2 (9/9 topics, ~7,330 lines, 110 code blocks, 70 verified programs)
 - [x] Chapter 4 - CP Level 3 (11/11 topics, ~8,310 lines, 115 code blocks, 65 verified programs, 65 solved + 98 unsolved problems)
 - [x] Chapter 5 - CP Level 4 (11/11 topics, ~10,030 lines, 121 code blocks, 65 verified programs, 65 solved + 95 unsolved problems)
-- [ ] Chapter 6 — CP Level 5
+- [ ] Chapter 6 - CP Level 5 (4/10 topics, ~3,500 lines, 44 code blocks, 20 verified programs, 20 solved + 20 unsolved problems)
 - [ ] Chapter 7 — CP Level 6
 - [ ] Chapter 8 — CP Level 7
 - [ ] Chapter 9 — CP Level 8
