@@ -1,19 +1,19 @@
 window.MDCP_MANIFEST = {
-  "generatedAt": "2026-12-07T05:14:54Z",
+  "generatedAt": "2026-12-07T05:28:45Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
     "chapters": 6,
-    "topics": 65,
-    "pages": 71,
-    "words": 388700,
-    "minutes": 1851,
-    "hours": 30.9,
-    "sections": 1284,
-    "codeBlocks": 1083,
-    "programs": 482,
-    "solutions": 214
+    "topics": 67,
+    "pages": 73,
+    "words": 400295,
+    "minutes": 1907,
+    "hours": 31.8,
+    "sections": 1321,
+    "codeBlocks": 1103,
+    "programs": 502,
+    "solutions": 234
   },
   "chapters": [
     {
@@ -993,18 +993,44 @@ window.MDCP_MANIFEST = {
           "codeBlocks": 10,
           "programs": 5,
           "solutions": 5
+        },
+        {
+          "path": "CP Level 5/Topic 09 - Level 5 Solved Problem Set.md",
+          "number": 9,
+          "label": "Level 5 Solved Problem Set",
+          "title": "Topic 09 — Level 5 Solved Problem Set",
+          "kind": "topic",
+          "words": 8175,
+          "minutes": 39,
+          "sections": 23,
+          "codeBlocks": 20,
+          "programs": 20,
+          "solutions": 20
+        },
+        {
+          "path": "CP Level 5/Topic 10 - Level 5 Unsolved Problem Set.md",
+          "number": 10,
+          "label": "Level 5 Unsolved Problem Set",
+          "title": "Topic 10 — Level 5 Unsolved Problem Set",
+          "kind": "topic",
+          "words": 3292,
+          "minutes": 16,
+          "sections": 14,
+          "codeBlocks": 0,
+          "programs": 0,
+          "solutions": 0
         }
       ],
-      "words": 39116,
-      "minutes": 186,
+      "words": 50711,
+      "minutes": 242,
       "overview": {
         "path": "CP Level 5/README.md",
         "number": 0,
         "label": "Chapter overview",
         "title": "Chapter 6 - CP Level 5",
         "kind": "chapter",
-        "words": 2154,
-        "minutes": 10,
+        "words": 2282,
+        "minutes": 11,
         "sections": 7,
         "codeBlocks": 0,
         "programs": 0,
@@ -1822,8 +1848,8 @@ window.MDCP_MANIFEST = {
       "chapter": "CP Level 5",
       "chapterIndex": 6,
       "accent": "#34d399",
-      "minutes": 10,
-      "words": 2154,
+      "minutes": 11,
+      "words": 2282,
       "order": 62
     },
     {
@@ -1929,6 +1955,32 @@ window.MDCP_MANIFEST = {
       "minutes": 17,
       "words": 3649,
       "order": 70
+    },
+    {
+      "path": "CP Level 5/Topic 09 - Level 5 Solved Problem Set.md",
+      "title": "Topic 09 — Level 5 Solved Problem Set",
+      "label": "Level 5 Solved Problem Set",
+      "kind": "topic",
+      "number": 9,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 39,
+      "words": 8175,
+      "order": 71
+    },
+    {
+      "path": "CP Level 5/Topic 10 - Level 5 Unsolved Problem Set.md",
+      "title": "Topic 10 — Level 5 Unsolved Problem Set",
+      "label": "Level 5 Unsolved Problem Set",
+      "kind": "topic",
+      "number": 10,
+      "chapter": "CP Level 5",
+      "chapterIndex": 6,
+      "accent": "#34d399",
+      "minutes": 16,
+      "words": 3292,
+      "order": 72
     }
   ]
 };

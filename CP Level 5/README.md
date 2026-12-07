@@ -1,6 +1,6 @@
 # Chapter 6 - CP Level 5
 
-> **Batch 2 of 3 complete · 8 topics live · 5,983 lines · 36,962 words · 87 code blocks · 40 complete programs · 40 solved + 40 unsolved problems · ≈ 2.9 hours of reading**
+> **Chapter complete · 10 topics · 8,199 lines · 48,429 words · 107 code blocks · 60 complete programs · 60 solved + 90 unsolved problems · ≈ 3.8 hours of reading**
 
 Chapter 6 begins the transition from “I know the standard algorithms” to “I can choose the right representation.” The first four topics are all about trees, but they are not four variations of the same idea. They are four different ways of looking at the same object:
 
@@ -16,13 +16,15 @@ The next four topics change the representation again:
 - **Topic 07** stores counts, prefix sums, and last occurrences in a hash map.
 - **Topic 08** splits an exponential search space into two halves and merges them.
 
-Together they cover most of the tree, string, and search material that appears in contests before heavy-light decomposition, suffix automata, and advanced divide-and-conquer. Every solved problem is written as contest prose, with the technique hidden until the solution disclosure. Every complete program was compiled and run against the input and output shown.
+The final two topics are the chapter's problem sets. Topic 09 contains twenty fully worked problems that combine the eight techniques. Topic 10 contains fifty unsolved contest-style problems with constraints and difficulty labels, but no solutions.
 
-> **Status.** Batch 2 is complete: Topics 01–08 are written, all 40 complete programs are verified, and each topic has five solved and five unsolved problems. Batch 3 adds the Level 5 solved and unsolved problem sets.
+Every solved problem is written as contest prose, with the technique hidden until the solution disclosure. Every complete program was compiled and run against the input and output shown.
+
+> **Status.** The chapter is complete: Topics 01–10 are written, all 60 complete programs are verified, and the exercises contain 60 solved and 90 unsolved problems.
 
 ---
 
-## What this batch contains
+## What this chapter contains
 
 | # | Topic | What it gives you | Sections | Lines | ~Time |
 |---|---|---|---|---|---|
@@ -34,8 +36,10 @@ Together they cover most of the tree, string, and search material that appears i
 | 06 | [Hashing](Topic%2006%20-%20Hashing.md) | Polynomial hashes, substring equality, Rabin–Karp, LCP, distinct substrings, palindrome queries | 18 | 679 | 18 min |
 | 07 | [Hashmaps](Topic%2007%20-%20Hashmaps.md) | Frequency maps, prefix-sum counts, zero-sum stretches, pair counting, distinct windows | 17 | 582 | 15 min |
 | 08 | [Meet in the Middle](Topic%2008%20-%20Meet%20in%20the%20Middle.md) | Subset-sum counting, capacity maximisation, four-array sums, range counts, balanced partition | 18 | 653 | 17 min |
+| 09 | [Level 5 Solved Problem Set](Topic%2009%20-%20Level%205%20Solved%20Problem%20Set.md) | Twenty full solutions combining trees, Euler tours, LCA, ternary search, hashing, hash maps, and meet-in-the-middle | 23 | 1,897 | 39 min |
+| 10 | [Level 5 Unsolved Problem Set](Topic%2010%20-%20Level%205%20Unsolved%20Problem%20Set.md) | Fifty contest-style problems with constraints and difficulty, grouped by technique | 14 | 319 | 16 min |
 
-**Batch totals:** 8 topics · 139 sections · 5,983 lines · 36,962 words · 87 `cpp` blocks · **40 complete programs compiled and run against the output shown** · 40 collapsible solutions · 40 unsolved problems.
+**Chapter totals:** 10 topics · 176 sections · 8,199 lines · 48,429 words · 107 `cpp` blocks · **60 complete programs compiled and run against the output shown** · 60 collapsible solutions · 90 unsolved problems.
 
 ---
 
@@ -73,6 +77,14 @@ An `unordered_map` turns a nested loop into one pass. The topic separates the pa
 
 When $n$ is around 40, $2^n$ is too large but $2^{n/2}$ is routine. Meet-in-the-middle enumerates both halves, sorts one, and binary searches the complement from the other. The topic applies the pattern to subset-sum counting, maximum subset sum under a capacity, four-array zero-sum counting, range counting, and balanced partitioning. It also marks the practical limit: the method is for $n \le 40$, not $n \ge 50$.
 
+### Topic 09 — Level 5 Solved Problem Set
+
+Twenty problems, each with a full explanation and a verified program. The set covers tree independent set, weighted diameter, rerooting, Euler flattening with a Fenwick tree, LCA distances, convex minimisation, plateau search, substring hashing, Rabin–Karp, LCP, distinct substrings, prefix-sum maps, pair counting, distinct windows, and five meet-in-the-middle variants. The problems are ordered to alternate between direct templates and small twists.
+
+### Topic 10 — Level 5 Unsolved Problem Set
+
+Fifty problems grouped by technique: tree DP, rerooting, Euler tours, LCA, unimodal search, hashing, hash maps, meet-in-the-middle, and a mixed group. Each statement gives constraints and a difficulty label. There are no solutions. The set is designed to train technique recognition, not template recall.
+
 ---
 
 ## Prerequisites
@@ -93,7 +105,7 @@ If recursion is still your default, read Topic 01's iterative DFS carefully. A c
 
 ---
 
-## What you will be able to do after this batch
+## What you will be able to do after this chapter
 
 - [ ] Root a tree iteratively and produce a preorder/postorder without stack overflow.
 - [ ] Compute subtree sizes, depths, and subtree sums in one pass.
@@ -119,48 +131,44 @@ If recursion is still your default, read Topic 01's iterative DFS carefully. A c
 - [ ] Count subarrays with sum $k$, including negative values.
 - [ ] Split a 40-item search space and merge the halves with binary search.
 - [ ] Solve subset-sum counting, capacity maximisation, four-array sums, range counts, and balanced partition.
+- [ ] Recognise which chapter technique a contest statement is hiding.
 
 ---
 
 ## Verification notes
 
-- All 40 complete programs were compiled with **MinGW.org GCC 6.3.0**, `-std=c++11 -O2`.
+- All 60 complete programs were compiled with **MinGW.org GCC 6.3.0**, `-std=c++11 -O2`.
 - Each program was run on the input shown in its **Input** block, and the **Output** block is the actual stdout, not a hand-written guess.
 - The code avoids C++14/17 features such as `std::clamp`, structured bindings, and `__int128`, so it matches the book's toolchain.
-- The eight topic files contain 87 `cpp` blocks in total. Forty of them are complete programs; the rest are short illustrative snippets.
-- The 40 solved problems each have a collapsible `<details><summary>Solution</summary>` block.
-- The 40 unsolved problems are grouped by topic and include constraints, but no solutions.
+- The ten topic files contain 107 `cpp` blocks in total. Sixty of them are complete programs; the rest are short illustrative snippets.
+- The 60 solved problems each have a collapsible `<details><summary>Solution</summary>` block.
+- The 90 unsolved problems include constraints and difficulty labels, but no solutions.
 
 ---
 
-## Suggested study plan for Batch 2
+## Suggested study plan
 
 | Day | Work | Goal |
 |---|---|---|
-| 1 | Topic 01, §1–§6 | Rooting, subtree DP, independent set |
-| 2 | Topic 01, §7–§13 | Diameter, vertex cover, edge cuts |
-| 3 | Topic 02, §1–§6 | Reroot formula, component sizes, distance sums |
-| 4 | Topic 02, §7–§13 | Eccentricity, weighted distances, maximum subtree |
-| 5 | Topic 03, §1–§6 | Euler flattening, intervals, point updates |
-| 6 | Topic 03, §7–§14 | Range add, range sum, flips |
-| 7 | Topic 04, §1–§7 | Euler walk, sparse table, LCA, distances |
-| 8 | Topic 04, §8–§14 | Path sums, set LCA, median |
-| 9 | Topic 05, §1–§8 | Ternary search, convex costs, peaks |
-| 10 | Topic 05, §9–§12 | Plateaus, leftmost maxima, unsolved problems |
-| 11 | Topic 06, §1–§7 | Prefix hashes, substring equality, Rabin–Karp |
-| 12 | Topic 06, §8–§14 | LCP, distinct substrings, palindromes, collisions |
-| 13 | Topic 07, §1–§7 | Frequencies, prefix-sum maps, zero-sum stretches |
-| 14 | Topic 07, §8–§13 | Pair counting, distinct windows, unsolved problems |
-| 15 | Topic 08, §1–§8 | Subset sums, knapsack, four-array sums |
-| 16 | Topic 08, §9–§14 | Range counts, balanced partition, limits |
-| 17 | Review | Re-solve one unsolved problem from each topic without notes |
+| 1–2 | Topic 01, §1–§13 | Rooting, subtree DP, independent set, diameter |
+| 3–4 | Topic 02, §1–§13 | Reroot formula, component sizes, distance sums |
+| 5–6 | Topic 03, §1–§14 | Euler flattening, point/range updates, flips |
+| 7–8 | Topic 04, §1–§14 | Euler walk, sparse table, LCA, path queries |
+| 9 | Topic 05, §1–§12 | Ternary search, convex costs, plateaus |
+| 10 | Topic 06, §1–§14 | Prefix hashes, Rabin–Karp, LCP, palindromes |
+| 11 | Topic 07, §1–§13 | Prefix-sum maps, pair counting, windows |
+| 12 | Topic 08, §1–§14 | Subset sums, four-array sums, partitions |
+| 13–14 | Topic 09, problems 1–20 | Work each solved problem before opening the solution |
+| 15 | Topic 10, first 25 | Solve without notes, one group at a time |
+| 16 | Topic 10, last 25 | Re-solve any problem that needed a hint |
+| 17 | Review | Write the invariant for one problem from every group |
 
-The reading time is about 2.9 hours, but the exercises are the real work. Do not count a topic as finished until you can write the iterative DFS, the reroot transition, and the prefix-hash subtraction from a blank file.
+The reading time is about 3.8 hours, but the exercises are the real work. Do not count a topic as finished until you can write its main template from a blank file and explain the complexity without notes.
 
 ---
 
-## Next batch
+## Next chapter
 
-Batch 3 covers Topics 09–10, the Level 5 solved and unsolved problem sets. Those sets combine trees, unimodal optimisation, hashing, hash maps, and meet-in-the-middle into longer contest-style problems. The templates from the first eight topics are assumed, so keep the iterative DFS, the prefix-hash struct, and the subset-sum generator close.
+Chapter 7 — CP Level 6 — moves to range queries and segment trees. The tree flattening and prefix-sum habits from this chapter carry over directly: a subtree becomes a range, a path becomes a sequence of ranges, and a lazy tag becomes the next representation to learn.
 
-> **Note on numbering.** The chapter syllabus lists eight technique topics before the two problem sets. Topics 01–08 are now all written, so the earlier gap around *Optimising Unimodal Functions* is resolved; it is Topic 05.
+> **Note on numbering.** The chapter syllabus lists eight technique topics followed by two problem sets. All ten are now written; *Optimising Unimodal Functions* is Topic 05, and the earlier numbering gap is resolved.
