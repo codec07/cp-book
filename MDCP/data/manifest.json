@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-07T05:28:45Z",
+  "generatedAt": "2026-12-08T03:09:54Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
-    "chapters": 6,
-    "topics": 67,
-    "pages": 73,
-    "words": 400295,
-    "minutes": 1907,
-    "hours": 31.8,
-    "sections": 1321,
-    "codeBlocks": 1103,
-    "programs": 502,
-    "solutions": 234
+    "chapters": 7,
+    "topics": 72,
+    "pages": 79,
+    "words": 418900,
+    "minutes": 1996,
+    "hours": 33.3,
+    "sections": 1379,
+    "codeBlocks": 1130,
+    "programs": 527,
+    "solutions": 260
   },
   "chapters": [
     {
@@ -1036,6 +1036,96 @@
         "programs": 0,
         "solutions": 1
       }
+    },
+    {
+      "id": "ch7",
+      "index": 7,
+      "folder": "CP Level 6",
+      "title": "CP Level 6",
+      "heading": "Chapter 7 - CP Level 6",
+      "accent": "#38bdf8",
+      "topics": [
+        {
+          "path": "CP Level 6/Topic 01 - Range Queries - Part 1 (Applications of Segment Trees).md",
+          "number": 1,
+          "label": "Range Queries - Part 1 (Applications of Segment Trees)",
+          "title": "Topic 01 — Range Queries — Part 1 (Applications of Segment Trees)",
+          "kind": "topic",
+          "words": 3748,
+          "minutes": 18,
+          "sections": 10,
+          "codeBlocks": 6,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 02 - Range Queries - Part 2 (Range Queries with Sweep Line).md",
+          "number": 2,
+          "label": "Range Queries - Part 2 (Range Queries with Sweep Line)",
+          "title": "Topic 02 — Range Queries — Part 2 (Range Queries with Sweep Line)",
+          "kind": "topic",
+          "words": 3127,
+          "minutes": 15,
+          "sections": 10,
+          "codeBlocks": 5,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 03 - Range Queries - Part 3 (Range Update Range Query).md",
+          "number": 3,
+          "label": "Range Queries - Part 3 (Range Update Range Query)",
+          "title": "Topic 03 — Range Queries — Part 3 (Range Update Range Query)",
+          "kind": "topic",
+          "words": 3876,
+          "minutes": 18,
+          "sections": 10,
+          "codeBlocks": 5,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 04 - Range Queries - Part 4 (Sparse Segment Tree & 2D Range Queries).md",
+          "number": 4,
+          "label": "Range Queries - Part 4 (Sparse Segment Tree & 2D Range Queries)",
+          "title": "Topic 04 — Range Queries — Part 4 (Sparse Segment Tree & 2D Range Queries)",
+          "kind": "topic",
+          "words": 3287,
+          "minutes": 16,
+          "sections": 10,
+          "codeBlocks": 6,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 05 - Range Queries - Part 5 (Divide and Conquer & Square Root Decomposition).md",
+          "number": 5,
+          "label": "Range Queries - Part 5 (Divide and Conquer & Square Root Decomposition)",
+          "title": "Topic 05 — Range Queries — Part 5 (Divide and Conquer & Square Root Decomposition)",
+          "kind": "topic",
+          "words": 2932,
+          "minutes": 14,
+          "sections": 10,
+          "codeBlocks": 5,
+          "programs": 5,
+          "solutions": 5
+        }
+      ],
+      "words": 18605,
+      "minutes": 89,
+      "overview": {
+        "path": "CP Level 6/README.md",
+        "number": 0,
+        "label": "Chapter overview",
+        "title": "Chapter 7 - CP Level 6",
+        "kind": "chapter",
+        "words": 1635,
+        "minutes": 8,
+        "sections": 8,
+        "codeBlocks": 0,
+        "programs": 0,
+        "solutions": 1
+      }
     }
   ],
   "flat": [
@@ -1981,6 +2071,83 @@
       "minutes": 16,
       "words": 3292,
       "order": 72
+    },
+    {
+      "path": "CP Level 6/README.md",
+      "title": "Chapter 7 - CP Level 6",
+      "label": "Chapter overview",
+      "kind": "chapter",
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 8,
+      "words": 1635,
+      "order": 73
+    },
+    {
+      "path": "CP Level 6/Topic 01 - Range Queries - Part 1 (Applications of Segment Trees).md",
+      "title": "Topic 01 — Range Queries — Part 1 (Applications of Segment Trees)",
+      "label": "Range Queries - Part 1 (Applications of Segment Trees)",
+      "kind": "topic",
+      "number": 1,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 18,
+      "words": 3748,
+      "order": 74
+    },
+    {
+      "path": "CP Level 6/Topic 02 - Range Queries - Part 2 (Range Queries with Sweep Line).md",
+      "title": "Topic 02 — Range Queries — Part 2 (Range Queries with Sweep Line)",
+      "label": "Range Queries - Part 2 (Range Queries with Sweep Line)",
+      "kind": "topic",
+      "number": 2,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 15,
+      "words": 3127,
+      "order": 75
+    },
+    {
+      "path": "CP Level 6/Topic 03 - Range Queries - Part 3 (Range Update Range Query).md",
+      "title": "Topic 03 — Range Queries — Part 3 (Range Update Range Query)",
+      "label": "Range Queries - Part 3 (Range Update Range Query)",
+      "kind": "topic",
+      "number": 3,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 18,
+      "words": 3876,
+      "order": 76
+    },
+    {
+      "path": "CP Level 6/Topic 04 - Range Queries - Part 4 (Sparse Segment Tree & 2D Range Queries).md",
+      "title": "Topic 04 — Range Queries — Part 4 (Sparse Segment Tree & 2D Range Queries)",
+      "label": "Range Queries - Part 4 (Sparse Segment Tree & 2D Range Queries)",
+      "kind": "topic",
+      "number": 4,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 16,
+      "words": 3287,
+      "order": 77
+    },
+    {
+      "path": "CP Level 6/Topic 05 - Range Queries - Part 5 (Divide and Conquer & Square Root Decomposition).md",
+      "title": "Topic 05 — Range Queries — Part 5 (Divide and Conquer & Square Root Decomposition)",
+      "label": "Range Queries - Part 5 (Divide and Conquer & Square Root Decomposition)",
+      "kind": "topic",
+      "number": 5,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 14,
+      "words": 2932,
+      "order": 78
     }
   ]
 }

@@ -53,7 +53,7 @@ Every topic file follows the same contract:
 | 4 | [CP Level 3](CP%20Level%203/README.md) | `CP Level 3/` | 11 | **Complete** |
 | 5 | [CP Level 4](CP%20Level%204/README.md) | `CP Level 4/` | 11 | **Complete** |
 | 6 | [CP Level 5](CP%20Level%205/README.md) | `CP Level 5/` | 10 | **Complete** |
-| 7 | CP Level 6 | `CP Level 6/` | 11 | Planned |
+| 7 | [CP Level 6](CP%20Level%206/README.md) | `CP Level 6/` | 11 | **In progress (5/11)** |
 | 8 | CP Level 7 | `CP Level 7/` | 10 | Planned |
 | 9 | CP Level 8 | `CP Level 8/` | 11 | Planned |
 | 10 | CP Level 9 | `CP Level 9/` | 12 | Planned |
