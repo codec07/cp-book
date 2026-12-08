@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-08T03:09:54Z",
+  "generatedAt": "2026-12-08T03:26:32Z",
   "book": {
     "title": "Competitive Programming using C++",
     "name": "MDCP",
     "tagline": "Markdown Competitive Programming",
     "chapters": 7,
-    "topics": 72,
-    "pages": 79,
-    "words": 418900,
-    "minutes": 1996,
-    "hours": 33.3,
-    "sections": 1379,
-    "codeBlocks": 1130,
-    "programs": 527,
-    "solutions": 260
+    "topics": 76,
+    "pages": 83,
+    "words": 434824,
+    "minutes": 2071,
+    "hours": 34.5,
+    "sections": 1419,
+    "codeBlocks": 1153,
+    "programs": 547,
+    "solutions": 280
   },
   "chapters": [
     {
@@ -1109,18 +1109,70 @@
           "codeBlocks": 5,
           "programs": 5,
           "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 06 - Advanced Trees - Part 1 (Quick Recap & Binary Jumping).md",
+          "number": 6,
+          "label": "Advanced Trees - Part 1 (Quick Recap & Binary Jumping)",
+          "title": "Topic 06 — Advanced Trees — Part 1 (Quick Recap & Binary Jumping)",
+          "kind": "topic",
+          "words": 3365,
+          "minutes": 16,
+          "sections": 10,
+          "codeBlocks": 7,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 07 - Advanced Trees - Part 2 (Small-To-Large Merging & Heavy-Light Decomposition).md",
+          "number": 7,
+          "label": "Advanced Trees - Part 2 (Small-To-Large Merging & Heavy-Light Decomposition)",
+          "title": "Topic 07 — Advanced Trees — Part 2 (Small-To-Large Merging & Heavy-Light Decomposition)",
+          "kind": "topic",
+          "words": 4039,
+          "minutes": 19,
+          "sections": 10,
+          "codeBlocks": 5,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 08 - Advanced Trees - Part 3 (Centroid Decomposition).md",
+          "number": 8,
+          "label": "Advanced Trees - Part 3 (Centroid Decomposition)",
+          "title": "Topic 08 — Advanced Trees — Part 3 (Centroid Decomposition)",
+          "kind": "topic",
+          "words": 3835,
+          "minutes": 18,
+          "sections": 10,
+          "codeBlocks": 6,
+          "programs": 5,
+          "solutions": 5
+        },
+        {
+          "path": "CP Level 6/Topic 09 - Advanced Trees - Part 4 (Virtual Trees & Kruskals Reconstruction Tree).md",
+          "number": 9,
+          "label": "Advanced Trees - Part 4 (Virtual Trees & Kruskals Reconstruction Tree)",
+          "title": "Topic 09 — Advanced Trees — Part 4 (Virtual Trees & Kruskal Reconstruction Tree)",
+          "kind": "topic",
+          "words": 4403,
+          "minutes": 21,
+          "sections": 10,
+          "codeBlocks": 5,
+          "programs": 5,
+          "solutions": 5
         }
       ],
-      "words": 18605,
-      "minutes": 89,
+      "words": 34529,
+      "minutes": 164,
       "overview": {
         "path": "CP Level 6/README.md",
         "number": 0,
         "label": "Chapter overview",
         "title": "Chapter 7 - CP Level 6",
         "kind": "chapter",
-        "words": 1635,
-        "minutes": 8,
+        "words": 1917,
+        "minutes": 9,
         "sections": 8,
         "codeBlocks": 0,
         "programs": 0,
@@ -2080,8 +2132,8 @@
       "chapter": "CP Level 6",
       "chapterIndex": 7,
       "accent": "#38bdf8",
-      "minutes": 8,
-      "words": 1635,
+      "minutes": 9,
+      "words": 1917,
       "order": 73
     },
     {
@@ -2148,6 +2200,58 @@
       "minutes": 14,
       "words": 2932,
       "order": 78
+    },
+    {
+      "path": "CP Level 6/Topic 06 - Advanced Trees - Part 1 (Quick Recap & Binary Jumping).md",
+      "title": "Topic 06 — Advanced Trees — Part 1 (Quick Recap & Binary Jumping)",
+      "label": "Advanced Trees - Part 1 (Quick Recap & Binary Jumping)",
+      "kind": "topic",
+      "number": 6,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 16,
+      "words": 3365,
+      "order": 79
+    },
+    {
+      "path": "CP Level 6/Topic 07 - Advanced Trees - Part 2 (Small-To-Large Merging & Heavy-Light Decomposition).md",
+      "title": "Topic 07 — Advanced Trees — Part 2 (Small-To-Large Merging & Heavy-Light Decomposition)",
+      "label": "Advanced Trees - Part 2 (Small-To-Large Merging & Heavy-Light Decomposition)",
+      "kind": "topic",
+      "number": 7,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 19,
+      "words": 4039,
+      "order": 80
+    },
+    {
+      "path": "CP Level 6/Topic 08 - Advanced Trees - Part 3 (Centroid Decomposition).md",
+      "title": "Topic 08 — Advanced Trees — Part 3 (Centroid Decomposition)",
+      "label": "Advanced Trees - Part 3 (Centroid Decomposition)",
+      "kind": "topic",
+      "number": 8,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 18,
+      "words": 3835,
+      "order": 81
+    },
+    {
+      "path": "CP Level 6/Topic 09 - Advanced Trees - Part 4 (Virtual Trees & Kruskals Reconstruction Tree).md",
+      "title": "Topic 09 — Advanced Trees — Part 4 (Virtual Trees & Kruskal Reconstruction Tree)",
+      "label": "Advanced Trees - Part 4 (Virtual Trees & Kruskals Reconstruction Tree)",
+      "kind": "topic",
+      "number": 9,
+      "chapter": "CP Level 6",
+      "chapterIndex": 7,
+      "accent": "#38bdf8",
+      "minutes": 21,
+      "words": 4403,
+      "order": 82
     }
   ]
 }
